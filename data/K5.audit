@@ -1,0 +1,13 @@
+origp types 26 27 29 30 31 boxes 1242 shallow 17322172 depth 28 transfers 184067 deep 6226025 max bias 48 extra depth 30
+ztail types 33 34 36 40 44 47 53 57 76 77 83 84 100 boxes 3837 shallow 8327901 depth 29 transfers 17118 deep 37508 max bias 48 extra depth 20
+forcedC types 6 7 8 12 13 15 20 boxes 2329 shallow 49963229 depth 34 transfers 99128 deep 209610 max bias 48 extra depth 23
+forcedB types 2 3 4 boxes 700 shallow 37460996 depth 33 transfers 18034 deep 29182 max bias 35 extra depth 9
+forcedA types 1 boxes 148 shallow 78717040 depth 38 transfers 97434 deep 494616 max bias 48 extra depth 20
+forced types 29 roots 8256 nodes 198788279
+tiny boxes 5 shallow 14997357 shallow depth 44 transfers 0 deep 0 bias depth <= 26
+free4 boxes 4 shallow 24038172 shallow depth 39 transfers 187 deep 253 bias depth <= 27
+q28 boxes 1 shallow 4715115 shallow depth 36 transfers 11176 deep 657360 bias depth <= 39
+last8 boxes 8 shallow 54007592 shallow depth 37 transfers 108181 deep 1319411 bias depth <= 48
+all-free nodes 99735260
+structure mutations rejected 13
+K5 all 30 types, 8274 half-boxes, nodes 298523539

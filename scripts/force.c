@@ -1,0 +1,262 @@
+/* Simultaneous monotone table-family screen on a five-player, K5 with specified forced edges.
+   Each undetermined local tie is provisionally allowed in both colours.
+   A cell is discarded only by a common linear upper bound on all corners. */
+typedef unsigned long long U;
+typedef unsigned int A;
+typedef unsigned char B;
+typedef unsigned __int128 W;
+extern int printf(const char *,...);
+extern int scanf(const char *,...);
+extern int fflush(void *);
+extern int atoi(const char *);
+extern void abort(void);
+extern void *open_archive(const char*,const char*) __asm__("fopen");
+extern int put_archive(void*,const char*,...) __asm__("fprintf");
+extern int fclose(void*);
+static void *archive;
+static int key;
+extern void *memcpy(void*,const void*,__SIZE_TYPE__);
+enum {D=27,N=1024,MAXT=60};
+static A H[MAXT][N] __attribute__((aligned(64)));
+static A T[MAXT][N] __attribute__((aligned(64)));
+
+static int cut[10],left[10],pair[5][5],star[5][4],tie[30][4],idx[5][16];
+static A must[2][N],unknown;
+static U legal[5];
+static int width[5],shift[5],match[30],ntypes;
+static U nodes,pruned,partial,budget,pcut,tcut,empty,stuck,maxdepth;
+static int ratio,flag,details,s2;
+static void init(void){
+   int k=0;
+   for(int i=0;i<5;i++)for(int j=i+1;j<5;j++)pair[i][j]=pair[j][i]=k++;
+   for(int i=0;i<5;i++){
+       k=0;
+       for(int j=0;j<5;j++)if(i!=j)star[i][k++]=pair[i][j];
+   }
+}
+static void read_group(void){
+   ntypes=0;
+   for(int i=0;i<5;i++){
+      if(scanf("%d%llu",width+i,legal+i)!=2)abort();
+      if(width[i]<0||width[i]>6||!legal[i])abort();
+      shift[i]=ntypes;ntypes+=width[i];
+      int seen=0;
+      for(int z=0;z<16;z++){
+         int val;
+         if(scanf("%d",&val)!=1||val<0||val>=ntypes+2)abort();
+         idx[i][z]=val;
+         if(val<2)continue;
+         int j=val-2;if(j<shift[i])abort();
+         for(int b=0;b<4;b++)tie[j][b]=star[i][b];
+         match[j]=z;seen|=1<<(j-shift[i]);
+      }
+      if(seen!=(1<<width[i])-1)abort();
+   }
+   unknown=(1u<<ntypes)-1;
+   for(int m=0;m<N;m++){
+      A bit=0;int h=1,t=1;
+      for(int i=0;i<5;i++){
+         int z=0;for(int j=0;j<4;j++)z|=((m>>star[i][j])&1)<<j;
+         int val=idx[i][z];
+         if(!val)h=0;
+         else if(val==1)t=0;
+         else bit|=1u<<(val-2);
+      }
+      must[0][m]=h?bit:~0u;must[1][m]=t?bit:~0u;
+   }
+}
+static int impossible(A hn,A tn){
+    for(int i=0;i<5;i++){
+       A sz=(1u<<width[i])-1;
+       if((((hn|tn)>>shift[i])&sz)!=sz)continue;
+       A val=(tn>>shift[i])&sz;
+       if(!(legal[i]>>val&1))return 1;
+    }
+    return 0;
+}
+typedef A Vec __attribute__((vector_size(64),may_alias));
+static inline A maxlin(const A *restrict x,const A *restrict y,A a,A b,int size){
+    const Vec *xx=(const Vec*)x,*yy=(const Vec*)y;
+    Vec v={0};
+    for(int i=0;i<(size>>4);i++){
+        Vec z=xx[i]*a+yy[i]*b;
+        v=__builtin_elementwise_max(v,z);
+    }
+    return __builtin_reduce_max(v);
+}
+static inline void halve(const A *restrict x,A *restrict y,int size,int k,int b){
+    const Vec *xx=(const Vec*)x;Vec *yy=(Vec*)y;
+    int nvec=size>>4;
+    if(k>=4){
+        int bit=1<<(k-4),off=b*bit;
+        for(int i=0;i<nvec;i++)yy[i]=xx[i]+xx[(i&~bit)|off];
+    }else{
+        int m=1<<k;
+        const Vec idx={0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15};
+        Vec j=(idx&~(A)m)+(A)(b*m);
+        for(int i=0;i<nvec;i++){
+            Vec r=xx[i];
+            Vec rr=(Vec)__builtin_ia32_permvarsi512((__attribute__((vector_size(64))) int)r,
+                (__attribute__((vector_size(64))) int)j);
+            yy[i]=r+rr;
+        }
+    }
+}
+
+static inline int detect(A *x,A *y,int dep){
+   A h=x[N-1],t=y[0],s=1u<<dep;
+   U raw=(U)139*s;
+   if((U)1000*h<raw||(U)1000*t<raw)return 1;
+   A dx=h-x[0],dy=t-y[N-1];
+   A q=dx+dy?(32*dy+(dx+dy)/2)/(dx+dy):16;
+   U bar=(raw*32+999)/1000;
+   if(x[0]*q+t*(32-q)>=bar||h*q+y[N-1]*(32-q)>=bar)return 0;
+   if(maxlin(x,y,q,32-q,N)<bar)return 2;
+   return 0;
+}
+/* Rebuild the upper controls from the two masks and the dyadic cell. */
+static inline void rebuild(A *a,A forbid,int col){
+    for(int i=0;i<N;i++){
+       A m=must[col][i];
+       a[i]=(m!=~0u&&!(m&forbid));
+    }
+    typedef A V __attribute__((vector_size(64),may_alias));
+    for(int k=0;k<10;k++)if(cut[k]){
+        A p=left[k],q=(1<<cut[k])-p;
+        if(k<4){
+           V *xx=(V*)a;
+           int bit=1<<k;
+           const V seq={0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15};
+           V sw=seq^(A)bit;
+           V mask=(seq&(A)bit)!=0;
+           for(int j=0;j<64;j++){
+              V aa=xx[j];
+              V bb=(V)__builtin_ia32_permvarsi512((__attribute__((vector_size(64))) int)aa,
+                  (__attribute__((vector_size(64))) int)sw);
+              V lower=(aa&~mask)|(bb&mask);
+              V upper=(aa&mask)|(bb&~mask);
+              V common=lower*(q-1)+upper*p;
+              xx[j]=common+aa;
+           }
+        }else{
+           int bit=1<<(k-4);
+           V *xx=(V*)a;
+           for(int i=0;i<64;i+=2*bit)for(int j=i;j<i+bit;j++){
+               V u=xx[j],v=xx[j+bit],z=u*(q-1)+v*p;
+               xx[j]=z+u;xx[j+bit]=z+v;
+           }
+        }
+    }
+}
+/* Choose a tie with large endpoint probability for both colours. */
+static inline int choose(A *x,A *y,int dep,A hn,A tn,int *is_tie){
+    U l=1ULL<<dep;
+    U best=0;int kbest=0;
+    A h=x[N-1],t=y[0];
+    for(int i=0;i<10;i++){
+        U d=(U)(h-x[N-1-(1<<i)])+(t-y[1<<i]);
+        U score=4*d+(l>>cut[i]);
+        if(score>best){best=score;kbest=i;}
+    }
+    U tmax=0;int ti=-1;
+    if(dep>=s2){
+       A bits=unknown&~(hn|tn);
+       while(bits){
+          int j=__builtin_ctz(bits);
+          bits&=bits-1;
+          U a=l,b=l;
+          for(int z=0;z<4;z++){
+              int e=tie[j][z];U p=left[e],q=(1u<<cut[e])-p;
+              if(match[j]>>z&1){a=(a*(p+1))>>cut[e];b=(b*p)>>cut[e];}
+              else{a=(a*(q-1))>>cut[e];b=(b*q)>>cut[e];}
+          }
+          U val=a+b;
+          if(flag==1){
+             val=l;
+             for(int z=0;z<4;z++){
+                int e=tie[j][z];U p=left[e],q=(1u<<cut[e])-p;
+                val=(val*((match[j]>>z&1)?p+1:q))>>cut[e];
+             }
+          }
+          if(val>tmax){tmax=val;ti=j;}
+       }
+    }
+    if(ti>=0&&(dep==D-1||ratio*tmax>=best)){
+       *is_tie=1;return ti;
+    }
+    *is_tie=0;return kbest;
+}
+static void tree(int lev,int dep,A hn,A tn){
+   if(nodes>=budget)return;
+   nodes++;
+   if((U)lev>maxdepth)maxdepth=lev;
+   if(impossible(hn,tn)){empty++;return;}
+   A *x=H[lev],*y=T[lev];
+   if(detect(x,y,dep)){
+        pruned++;
+        if((hn|tn)!=unknown)partial++;
+        return;
+   }
+   int st;
+   int k=choose(x,y,dep,hn,tn,&st);
+   if(st){
+       tcut++;
+       rebuild(H[lev+1],hn|(1u<<k),0);
+       memcpy(T[lev+1],T[lev],sizeof(T[lev]));
+       tree(lev+1,dep,hn|(1u<<k),tn);
+       if(nodes>=budget)return;
+       memcpy(H[lev+1],H[lev],sizeof(H[lev]));
+       rebuild(T[lev+1],tn|(1u<<k),1);
+       tree(lev+1,dep,hn,tn|(1u<<k));
+   }else if(dep<D-1){
+       pcut++;
+       cut[k]++;left[k]*=2;
+       for(int b=0;b<2;b++){
+           halve(H[lev],H[lev+1],N,k,b);
+           halve(T[lev],T[lev+1],N,k,b);
+           tree(lev+1,dep+1,hn,tn);
+           left[k]++;
+       }
+       cut[k]--;left[k]=(left[k]-2)/2;
+   }else{
+       stuck++;
+       if(archive){
+          put_archive(archive,"%d %u %u",key,hn,tn);
+          for(int i=0;i<10;i++)put_archive(archive," %d %d",left[i],cut[i]);
+          put_archive(archive,"\n");
+       }
+       if(details&&stuck<3){
+          printf("  active %u %u",hn,tn);
+          for(int i=0;i<10;i++)printf(" %d/%d",left[i],1<<cut[i]);
+          printf("\n");
+       }
+   }
+}
+int main(int argc,char **argv){
+   init();
+   budget=argc>1?(U)atoi(argv[1]):100000;
+   ratio=argc>2?atoi(argv[2]):3;
+   flag=argc>3?atoi(argv[3]):0;
+   s2=argc>4?atoi(argv[4]):10;
+   details=argc>5?atoi(argv[5]):0;
+   if(argc>6){archive=open_archive(argv[6],"w");if(!archive)abort();}
+   int base,group,ng;
+   while(scanf("%d%d",&group,&ng)==2){
+       if(group<0||group>=119||ng<1||ng>1024)abort();
+       read_group();
+       for(int j=0;j<ng;j++){
+          if(scanf("%d",&base)!=1||base<0||base>=1024)abort();
+          key=group*1024+base;
+          for(int i=0;i<10;i++)cut[i]=1,left[i]=(base>>i)&1;
+          rebuild(H[0],0,0);rebuild(T[0],0,1);
+          nodes=pruned=partial=pcut=tcut=empty=stuck=maxdepth=0;
+          tree(0,10,0,0);
+          if(archive)fflush(archive);
+          printf("%d %d %llu %llu %llu %llu %llu %llu %llu %llu\n",
+           group,base,nodes,pruned,partial,pcut,tcut,empty,stuck,maxdepth);
+       }
+       fflush((void*)0);
+   }
+   if(archive && fclose(archive))abort();
+   return 0;
+}

@@ -1,0 +1,6 @@
+tiny boxes 5 shallow 14997357 shallow depth 44 transfers 0 deep 0 bias depth <= 26
+free4 boxes 4 shallow 24038172 shallow depth 39 transfers 187 deep 253 bias depth <= 27
+q28 boxes 1 shallow 4715115 shallow depth 36 transfers 11176 deep 657360 bias depth <= 39
+last8 boxes 8 shallow 54007592 shallow depth 37 transfers 108181 deep 1319411 bias depth <= 48
+all-free nodes 99735260
+structure mutations rejected 13
