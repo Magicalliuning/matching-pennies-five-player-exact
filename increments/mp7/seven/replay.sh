@@ -29,3 +29,10 @@ lean -j1 -M6144 -o HarmonicZone.olean HarmonicZone.lean
 lean -j1 -M6144 -o HarmonicBox.olean HarmonicBox.lean
 lean -j1 -M6144 -o HarmonicResult.olean HarmonicResult.lean
 lean -j1 -M6144 -o CheckBand.olean CheckBand.lean
+lean -j1 -M6144 -o OuterCert.olean OuterCert.lean
+lean -j1 -M6144 -o OuterLaw.olean OuterLaw.lean
+lean -j1 -M6144 -o OuterData.olean OuterData.lean
+lean -j1 -M6144 -o OuterPrice.olean OuterPrice.lean
+lean -j1 -M6144 -o OuterWing.olean OuterWing.lean
+lean -j1 -M6144 -o OuterResult.olean OuterResult.lean
+lean -j1 -M6144 -o CheckOuter.olean CheckOuter.lean

@@ -474,3 +474,16 @@ OMA.S_matching_pennies_pairwise_shared_dice.Seven.Harmonic.box   [propext, Class
 OMA.S_matching_pennies_pairwise_shared_dice.Seven.Harmonic.band_bound   [propext, Classical.choice, Quot.sound]
 OMA.S_matching_pennies_pairwise_shared_dice.Seven.Least.outside_band   [propext, Classical.choice, Quot.sound]
 OMA.S_matching_pennies_pairwise_shared_dice.Seven.seven_band_iff   [propext, Classical.choice, Quot.sound]
+
+Fresh extension build on the verified base, 20261229, UTC+08. Checked modules: OuterCert, OuterLaw, OuterData, OuterPrice, OuterWing, OuterResult, CheckOuter
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Outer.inside   [propext]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Outer.outside   [propext]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Outer.first   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Outer.last   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Outer.Data.cost   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Outer.Data.middle   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Outer.Data.far   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Outer.Data.near   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Outer.band_bound   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Least.low_required   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.seven_low_iff   [propext, Classical.choice, Quot.sound]

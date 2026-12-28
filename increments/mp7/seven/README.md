@@ -53,3 +53,9 @@ The key is the tangent at the harmonic mean $2xy/(x+y)$. Let $s$ satisfy $E[F V^
 $$ A(h+k)/2+J=1-xy+xy(1-s)(1-\tau)+(y-x)\tau(h-k)/2. $$
 
 The first error is controlled by the low mode. The second has a favourable sign when $h\le k$. In the opposite order a tilted comparison on the second neighbour's inputs compensates for it. [HarmonicCut](src/HarmonicCut.lean) combines the two comparisons, [HarmonicZone](src/HarmonicZone.lean) handles a more general region, and [HarmonicBox](src/HarmonicBox.lean) proves that the stated hypotheses suffice. [CheckBand](src/CheckBand.lean) checks the original seven-player type and queries the axioms.
+
+## Removing both high-state trigger assumptions
+
+[Outer.band_bound and seven_low_iff](src/OuterResult.lean) strengthen the preceding result. In the same minimal-live optimum with a degree-two vertex, ordered spokes forced to a common colour, and a free edge joining their neighbours, **the two interval conditions and $400a_0\le a_1$ suffice**. No hypothesis on $h,k$ is required. In particular, for a strict counterexample the corresponding optimal representative must satisfy $a_1<400a_0$ whenever both spoke biases lie in the interval.
+
+[OuterData](src/OuterData.lean) bounds the low-state response costs. For $0.665<\tau\le0.730$, [OuterPrice](src/OuterPrice.lean) uses the tilted law and the product of the two payoff bounds. For $0.730<\tau<1$, [OuterWing](src/OuterWing.lean) reallocates the exterior signals to a single centre, then uses a lower bound on the joint trigger mass in the opposite column. Both intervals are excluded. For $\tau\le0.665$ the two high-state trigger estimates follow from the low-state bounds. The [two polynomial tests](src/OuterCert.lean) are checked by the Lean kernel and [OuterLaw](src/OuterLaw.lean) connects them to real inequalities. [CheckOuter](src/CheckOuter.lean) checks the reduction and queries the axioms. The unrestricted low mode and other networks still require proof.
