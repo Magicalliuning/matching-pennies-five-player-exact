@@ -505,3 +505,15 @@ OMA.S_matching_pennies_pairwise_shared_dice.Seven.BandProof.ordered   [propext, 
 OMA.S_matching_pennies_pairwise_shared_dice.Seven.BandProof.bound   [propext, Classical.choice, Quot.sound]
 OMA.S_matching_pennies_pairwise_shared_dice.Seven.Least.avoid_box   [propext, Classical.choice, Quot.sound]
 OMA.S_matching_pennies_pairwise_shared_dice.Seven.seven_box_iff   [propext, Classical.choice, Quot.sound]
+
+Fresh extension build on the verified base, 20261229, UTC+08. Checked modules: ExtremeLaw, ExtremeDrop, ExtremePrice, ExtremeResult, CheckTrigger
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Extreme.cert   [propext]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Extreme.scalar   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Extreme.omit_two   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Extreme.cap   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Extreme.limited   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Extreme.compare   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Extreme.restrict   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Extreme.trigger   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Extreme.cap_mean   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.seven_light_iff   [propext, Classical.choice, Quot.sound]

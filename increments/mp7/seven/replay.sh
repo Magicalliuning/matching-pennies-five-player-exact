@@ -43,3 +43,8 @@ lean -j1 -M6144 -o BandWings.olean BandWings.lean
 lean -j1 -M6144 -o BandAssembly.olean BandAssembly.lean
 lean -j1 -M6144 -o BandResult.olean BandResult.lean
 lean -j1 -M6144 -o CheckBroad.olean CheckBroad.lean
+lean -j1 -M6144 -o ExtremeLaw.olean ExtremeLaw.lean
+lean -j1 -M6144 -o ExtremeDrop.olean ExtremeDrop.lean
+lean -j1 -M6144 -o ExtremePrice.olean ExtremePrice.lean
+lean -j1 -M6144 -o ExtremeResult.olean ExtremeResult.lean
+lean -j1 -M6144 -o CheckTrigger.olean CheckTrigger.lean

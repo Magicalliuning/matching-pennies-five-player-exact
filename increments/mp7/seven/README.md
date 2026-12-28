@@ -67,3 +67,13 @@ The first error is controlled by the low mode. The second has a favourable sign 
 The earlier small-mass result handles $400a_0\le a_1$. In the other case set $q=\sqrt{a_0/a_1}$, so $q>1/20$. Write $t=(x+y)/2$. The two distinct biases enter the new estimates through the exact inequalities $0\le t^2-xy\le1/40000$ and $|x-y|\le1/100$. In particular [BandShape](src/BandShape.lean) gives separate upper bounds for the arithmetic means of the two high-state and two low-state conditional responses. The bounds account for asymmetry. [BandWings](src/BandWings.lean) gives joint-event bounds and [BandAssembly](src/BandAssembly.lean) transfers the resulting inequalities to the finite optimization problem. The 143 leaves in [BoxBand](src/BoxBand.lean) cover the four parameters $t,s,\tau,q$. Each leaf is checked by the kernel. [BandBudget](src/BandBudget.lean) proves that no permitted leaf can contain a counterexample.
 
 The exact residual statement is [seven_box_iff](src/BandResult.lean), with [type and axiom checks](src/CheckBroad.lean). A strict improvement in the original measurable game would yield a minimal-live optimal table avoiding this entire closed box at every degree-two vertex. Networks with a spoke outside the interval and networks with no degree-two vertex are still under investigation.
+
+## A conditional response bound for arbitrary spoke biases
+
+[Extreme.cap_mean](src/ExtremeResult.lean) applies to any minimal-live optimal table with the degree-two structure `Channel.Live`. Keep both spokes fixed to the forced colour. Average over the free edge between the neighbours. Conditional on the other four players unanimously reporting the opposite colour, the probability that either specified neighbour reports the forced colour is strictly less than $97/100$. This bound applies to each neighbour individually, without the interval restriction in the previous result.
+
+To see the role of deleting two players, write $x,y$ for the two spoke probabilities and $ys,xs$ for the conditional response probabilities. Let $B$ be the four-player probability of opposite unanimity and $B_i$ the corresponding probability with the outside player $i$ omitted. [ExtremeDrop](src/ExtremeDrop.lean) gives
+
+$$ (1-x)B_i\le (1-xys)B. $$
+
+If $ys\ge 97/100$, then $B_i-B\le 3xB/(100(1-x))$. Average the second neighbour's response over the free bit and apply the four-player comparison bound to this function. [ExtremeLaw](src/ExtremeLaw.lean) verifies the scalar inequalities. [ExtremePrice](src/ExtremePrice.lean) transfers them back to the two columns, contradicting the known construction. [CheckTrigger](src/CheckTrigger.lean) checks the updated reduction `seven_light_iff`. Other degree-two cases and higher-degree networks remain.
