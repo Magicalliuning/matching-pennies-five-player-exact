@@ -36,3 +36,10 @@ lean -j1 -M6144 -o OuterPrice.olean OuterPrice.lean
 lean -j1 -M6144 -o OuterWing.olean OuterWing.lean
 lean -j1 -M6144 -o OuterResult.olean OuterResult.lean
 lean -j1 -M6144 -o CheckOuter.olean CheckOuter.lean
+lean -j1 -M6144 -o BoxBand.olean BoxBand.lean
+lean -j1 -M6144 -o BandBudget.olean BandBudget.lean
+lean -j1 -M6144 -o BandShape.olean BandShape.lean
+lean -j1 -M6144 -o BandWings.olean BandWings.lean
+lean -j1 -M6144 -o BandAssembly.olean BandAssembly.lean
+lean -j1 -M6144 -o BandResult.olean BandResult.lean
+lean -j1 -M6144 -o CheckBroad.olean CheckBroad.lean
