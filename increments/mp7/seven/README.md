@@ -35,3 +35,21 @@ In the comparison using only the high-state gates, biases $X,Y,Z$ preserve the f
 $$ (1-J+P(h+k))^3 < 27P^2hk. $$
 
 The equivalence requires $0<h,k\le1$, $0<P<hk$ and $J\le1$. The three additional necessary inequalities in `Rebalance.Restrictions` apply also when $P\ge hk$ and follow from [a product-preserving rebalancing](src/Rebalance.lean). These tests leave further cases unresolved. The [type and axiom checks](src/CheckTip.lean) run after the base in the same replay script.
+
+## A harmonic-mean tangent for unequal biases
+
+[Harmonic.band_bound and seven_band_iff](src/HarmonicResult.lean) exclude a further region. Take a globally optimal representative with minimal live support and a degree-two vertex as in `Channel.Live`. Call its forced colour positive. Order the two spoke probabilities $x\le y$. With both spokes positive, denote the two neighbours' response indicators by $F_i,G_i$ when their shared bit is in state $i$, positive for $i=1$. Write $V^+,V^-$ for unanimity of the four outside players, $a_i=E[F_i G_i V^+]$, $h=E[F_1 V^-]/E[V^-]$, $k=E[G_1 V^-]/E[V^-]$.
+
+The following three conditions together imply $v_7\le V$.
+
+* Both $x,y$ lie in $[0.64,0.65]$, with distinct values allowed.
+* Both $h,k$ are at least $19/20$.
+* $400a_0\le a_1$.
+
+There is no prescribed bias for the neighbours' shared bit. The outside four need not form pairs. The conditions concern a minimal-support optimum of the original game. Finding an arbitrary strategy in this region does not establish the global bound.
+
+The key is the tangent at the harmonic mean $2xy/(x+y)$. Let $s$ satisfy $E[F V^-]/E[V^-]=ys$ and $E[G V^-]/E[V^-]=xs$ with the shared bit averaged, set $q=\sqrt{a_0/a_1}$, and put $A=(x+y-2xy)\tau$. Then
+
+$$ A(h+k)/2+J=1-xy+xy(1-s)(1-\tau)+(y-x)\tau(h-k)/2. $$
+
+The first error is controlled by the low mode. The second has a favourable sign when $h\le k$. In the opposite order a tilted comparison on the second neighbour's inputs compensates for it. [HarmonicCut](src/HarmonicCut.lean) combines the two comparisons, [HarmonicZone](src/HarmonicZone.lean) handles a more general region, and [HarmonicBox](src/HarmonicBox.lean) proves that the stated hypotheses suffice. [CheckBand](src/CheckBand.lean) checks the original seven-player type and queries the axioms.

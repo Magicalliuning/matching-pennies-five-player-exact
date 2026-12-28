@@ -461,3 +461,16 @@ OMA.S_matching_pennies_pairwise_shared_dice.Seven.Rebalance.trials_iff   [propex
 OMA.S_matching_pennies_pairwise_shared_dice.Seven.Rebalance.necessary   [propext, Classical.choice, Quot.sound]
 OMA.S_matching_pennies_pairwise_shared_dice.Seven.Rebalance.from_game   [propext, Classical.choice, Quot.sound]
 OMA.S_matching_pennies_pairwise_shared_dice.Seven.seven_screened_iff   [propext, Classical.choice, Quot.sound]
+
+Fresh extension build on the verified base, 20261229, UTC+08. Checked modules: HarmonicFees, HarmonicCut, HarmonicTilt, HarmonicGate, HarmonicZone, HarmonicBox, HarmonicResult, CheckBand
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Harmonic.nested_fee   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Harmonic.tilted_fee   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Harmonic.line   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Harmonic.close   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Harmonic.tilted   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Harmonic.low_cost   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Harmonic.exclude   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Harmonic.box   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Harmonic.band_bound   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Least.outside_band   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.seven_band_iff   [propext, Classical.choice, Quot.sound]

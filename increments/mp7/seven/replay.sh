@@ -21,3 +21,11 @@ lean -j1 -M6144 -o Rebalance.olean Rebalance.lean
 lean -j1 -M6144 -o HighTriangle.olean HighTriangle.lean
 lean -j1 -M6144 -o TipTest.olean TipTest.lean
 lean -j1 -M6144 -o CheckTip.olean CheckTip.lean
+lean -j1 -M6144 -o HarmonicFees.olean HarmonicFees.lean
+lean -j1 -M6144 -o HarmonicCut.olean HarmonicCut.lean
+lean -j1 -M6144 -o HarmonicTilt.olean HarmonicTilt.lean
+lean -j1 -M6144 -o HarmonicGate.olean HarmonicGate.lean
+lean -j1 -M6144 -o HarmonicZone.olean HarmonicZone.lean
+lean -j1 -M6144 -o HarmonicBox.olean HarmonicBox.lean
+lean -j1 -M6144 -o HarmonicResult.olean HarmonicResult.lean
+lean -j1 -M6144 -o CheckBand.olean CheckBand.lean
