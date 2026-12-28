@@ -1,0 +1,8 @@
+# Pairwise shared dice
+
+Research by Liuning Peng (@Magicalliuning) with OpenAI Codex assistance in analysis, proof development, drafting and verification. The original game is due to [Brice, Henzinger and Thejaswini](https://arxiv.org/abs/2601.18303). [Wang's counterexample](https://doi.org/10.5281/zenodo.25133650) concerns the earlier formula with fair pairs. Here both biases are optimized, as proposed by @cole-dav in the [refined question](https://lefttosolve.com/p/matching-pennies-pairwise-shared-dice).
+
+* [Seven players](seven/) proves 128 HT ≤ 18/25, hence v₇ ≤ 3/40, and gives a structural reduction of the remaining upper bound. The exact value remains open.
+* [The proposed R2.H1 lower bound](r2h1/) includes a standalone Lean proof for every odd team size at least five.
+
+The [original Lean declarations](https://github.com/lefttosolve2/open-math-agents/blob/main/statements/matching-pennies-pairwise-shared-dice.lean) are credited to @cenyejinxi. The source blob is `8bd5eb84be92ba21c6ce176862dd3f70d96d6717`. We use narrower imports and omit the open theorem. The declarations from the namespace through `groupPairsValues` agree with that source. The upstream portions retain their [Apache 2.0 license](upstream/LICENSE) and [notice](upstream/NOTICE).

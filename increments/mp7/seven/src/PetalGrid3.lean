@@ -1,0 +1,92 @@
+import PetalGrid2
+namespace OMA.S_matching_pennies_pairwise_shared_dice.Seven.Petal
+
+def band3 : Band := ⟨660000,720000,335000⟩
+def cert3 : Tree :=
+  (.fork .prob
+    (.fork .mass
+      (.fork .prob
+        (.witness ⟨665295,0,0,500783⟩)
+        (.witness ⟨438749,0,0,676984⟩))
+      (.fork .mass
+        (.fork .arm
+          (.witness ⟨517671,0,0,916527⟩)
+          (.witness ⟨567294,0,0,855000⟩))
+        (.fork .arm
+          (.witness ⟨598386,0,0,1416627⟩)
+          (.witness ⟨616878,0,0,1362170⟩))))
+    (.fork .mass
+      (.witness ⟨0,0,0,701714⟩)
+      (.fork .mass
+        (.fork .prob
+          (.fork .arm
+            (.fork .prob
+              (.fork .gap
+                (.witness ⟨210812,0,1000000,1042144⟩)
+                (.fork .prob
+                  (.witness ⟨272444,0,879643,952418⟩)
+                  (.witness ⟨226566,0,1000000,975490⟩)))
+              (.witness ⟨109979,85146,1000000,1021635⟩))
+            (.fork .prob
+              (.fork .gap
+                (.fork .mass
+                  (.witness ⟨315109,0,0,888281⟩)
+                  (.fork .arm
+                    (.fork .prob
+                      (.witness ⟨342349,0,753222,998939⟩)
+                      (.witness ⟨284640,0,1000000,998939⟩))
+                    (.witness ⟨537367,0,0,975215⟩)))
+                (.fork .mass
+                  (.witness ⟨377753,0,0,888281⟩)
+                  (.fork .arm
+                    (.fork .prob
+                      (.witness ⟨523336,0,0,985383⟩)
+                      (.fork .mass
+                        (.fork .arm
+                          (.witness ⟨322196,0,731481,957785⟩)
+                          (.witness ⟨360101,0,541130,964325⟩))
+                        (.witness ⟨325744,0,1000000,983017⟩)))
+                    (.witness ⟨554170,0,0,944036⟩))))
+              (.witness ⟨114375,80750,1000000,1021635⟩)))
+          (.witness ⟨0,203183,1000000,1021635⟩))
+        (.fork .prob
+          (.fork .gap
+            (.fork .arm
+              (.fork .mass
+                (.fork .prob
+                  (.witness ⟨211350,116046,1000000,1120434⟩)
+                  (.witness ⟨0,341771,1000000,1091543⟩))
+                (.witness ⟨0,495533,1000000,1326529⟩))
+              (.fork .mass
+                (.fork .prob
+                  (.fork .prob
+                    (.witness ⟨355844,0,1000000,1160559⟩)
+                    (.fork .mass
+                      (.witness ⟨302575,0,1000000,1092410⟩)
+                      (.witness ⟨259524,129327,1000000,1185670⟩)))
+                  (.witness ⟨0,341771,1000000,1091543⟩))
+                (.fork .gap
+                  (.witness ⟨191765,0,1000000,1487555⟩)
+                  (.fork .prob
+                    (.fork .mass
+                      (.witness ⟨258497,185859,1000000,1305846⟩)
+                      (.fork .prob
+                        (.witness ⟨252911,195295,1000000,1490791⟩)
+                        (.witness ⟨36179,480552,1000000,1391905⟩)))
+                    (.witness ⟨0,510776,1000000,1273867⟩)))))
+            (.fork .arm
+              (.fork .prob
+                (.witness ⟨224003,227772,1000000,1091697⟩)
+                (.witness ⟨0,561311,1000000,1091697⟩))
+              (.fork .prob
+                (.fork .mass
+                  (.witness ⟨348877,5725,1000000,1075493⟩)
+                  (.witness ⟨5000000,5000000,1000000,1273867⟩))
+                (.witness ⟨0,561311,1000000,1091697⟩))))
+          (.witness ⟨0,340831,1000000,1186090⟩)))))
+
+set_option maxRecDepth 3000 in
+set_option maxHeartbeats 4000000 in
+theorem checked3 : verify band3 root cert3=true := by decide +kernel
+
+end OMA.S_matching_pennies_pairwise_shared_dice.Seven.Petal

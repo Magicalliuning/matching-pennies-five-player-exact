@@ -1,0 +1,19 @@
+#!/usr/bin/env bash
+# Invoke inside a Lean 4.33.1 Mathlib environment with LEAN_PATH set.
+set -euo pipefail
+cd "$(dirname "$0")"
+root=$PWD
+out=$(mktemp -d)
+echo "Fresh build in $out"
+(cd src && sha256sum --quiet -c ../SHA256SUMS)
+cp src/*.lean "$out/"
+cd "$out"
+export LEAN_PATH="$PWD:${LEAN_PATH:?use lake env, or set an absolute Mathlib search path}"
+lean --version
+while IFS= read -r mod; do
+  echo "$mod"
+  lean -j1 -M6144 -o "$mod.olean" "$mod.lean"
+done < "$root/modules"
+lean -j1 -M6144 -o CheckA12.olean CheckA12.lean | tee axioms.txt
+python3 "$root/check.py" axioms.txt
+lean -j1 -M6144 CheckMeasurable.lean

@@ -1,0 +1,10 @@
+# A realization proof for the proposed R2.H1
+
+For each odd team size at least five, every value from a triangle and disjoint pairs is bounded above by the value of the original measurable game. The triangle and the pairs are built from disjoint coordinates of the product measure. Neither the optimality of this construction nor a seven-player upper bound follows from this result.
+
+* [Standalone proof](LowerAdapter.lean) includes the original declarations through `groupPairsValues` and the exact proposed `H1`. In a Mathlib v4.33.1 checkout run `lake env lean /absolute/path/to/LowerAdapter.lean`. The last example checks the unfolded type. The file also prints the dependencies of `OMA.solution`.
+* [Integration source](matching-pennies-pairwise-shared-dice.R2.H1.lean) imports the generated OMA module from the [proposed reduction](https://github.com/Magicalliuning/open-math-agents/blob/511888262caa74d43a04f03cb92c11d5bae9518d/reductions/matching-pennies-pairwise-shared-dice.R2.lean). The proof body is identical. Its import requires that version of R2. The [parent PR](https://github.com/lefttosolve2/open-math-agents/pull/396694) was pending at the time of this release. This is a personal release, with no claim of acceptance by Left to Solve.
+
+The argument adapts Liuning Peng's [earlier Construction.lean](https://github.com/Magicalliuning/matching-pennies-five-player-exact/blob/9b39ce30104d57faf9f8d8bdfccfbee320fadd5f/lean/Construction.lean) with AI assistance. [MonMothma1ABY's merged R1](https://github.com/lefttosolve2/open-math-agents/blob/main/reductions/matching-pennies-pairwise-shared-dice.R1.lean#L592) already contains the same mathematical lower bound as `DiceLower.group_le`, with team size written as `2*m+3`. No priority claim is made.
+
+On 2026-12-29 (UTC+08) the standalone proof compiled from source with Lean 4.33.1. The unfolded example passed and `#print axioms OMA.solution` returned only `propext`, `Classical.choice` and `Quot.sound`. The exact integration file has SHA-256 `9278ebd96de9d80eeee11f265ea0634cfc664c6f625385b13f6e9531c6310e1d`. A fresh upstream check would require R2 on the main branch.
