@@ -25,3 +25,13 @@ The remaining inequality includes networks without a degree-two player. Passing 
 Use Lean 4.33.1 and Mathlib v4.33.1 with its dependencies built. From the Mathlib project run `lake env bash /absolute/path/to/seven/replay.sh` on Linux with Python 3 and GNU sha256sum. The script checks the source hashes, uses a new build directory, compiles the 292 modules in [dependency order](modules), runs [CheckA12](src/CheckA12.lean), and checks the axiom output. No precompiled project modules or exploratory programs are required. The [verification summary](verification.txt) is for an author-side rebuild.
 
 Liuning Peng with OpenAI Codex assistance in derivation, formalization, drafting and testing. See [attribution and scope](../README.md). The initial reduction and construction build on this repository's earlier Lean files. For the distinct general pair-removal approach see [MonMothma1ABY's R1](https://github.com/lefttosolve2/open-math-agents/pull/381658) and its [degree-two](https://github.com/lefttosolve2/open-math-agents/pull/382167) and [mandatory-input](https://github.com/lefttosolve2/open-math-agents/pull/382615) branches, including [amp2600's lemma](https://github.com/lefttosolve2/open-math-agents/pull/382670). These files do not import the upstream reduction.
+
+## Unequal spoke probabilities
+
+[TipTest](src/TipTest.lean) proves `Seven.seven_screened_iff`. The proof keeps the original measurable target on the left of the equivalence. For an ordered degree-two vertex let $x\le y$ be the two probabilities of the forced colour. Given unanimity of the other four players in the opposite colour, let $h,k$ be the two neighbours' high-state trigger probabilities. Let $\tau$ be the ratio of the mean positive payoff to the high-state positive payoff with both spokes pinned. Write $P=xy\tau$ and let $J$ be the opposite column divided by the probability of opposite unanimity of the other four.
+
+In the comparison using only the high-state gates, biases $X,Y,Z$ preserve the first column exactly if $XYZ=P$. The opposite probability after normalization is $1-XY-XZh-YZk+P(h+k)$. For $P<hk$ the best choice is $X=kw$, $Y=hw$, $Z=w$, where $w^3=P/(hk)$. AM–GM proves optimality. [HighTriangle](src/HighTriangle.lean) shows that strict failure of every interior comparison at that product is equivalent to
+
+$$ (1-J+P(h+k))^3 < 27P^2hk. $$
+
+The equivalence requires $0<h,k\le1$, $0<P<hk$ and $J\le1$. The three additional necessary inequalities in `Rebalance.Restrictions` apply also when $P\ge hk$ and follow from [a product-preserving rebalancing](src/Rebalance.lean). These tests leave further cases unresolved. The [type and axiom checks](src/CheckTip.lean) run after the base in the same replay script.

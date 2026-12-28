@@ -17,3 +17,7 @@ done < "$root/modules"
 lean -j1 -M6144 -o CheckA12.olean CheckA12.lean | tee axioms.txt
 python3 "$root/check.py" axioms.txt
 lean -j1 -M6144 CheckMeasurable.lean
+lean -j1 -M6144 -o Rebalance.olean Rebalance.lean
+lean -j1 -M6144 -o HighTriangle.olean HighTriangle.lean
+lean -j1 -M6144 -o TipTest.olean TipTest.lean
+lean -j1 -M6144 -o CheckTip.olean CheckTip.lean

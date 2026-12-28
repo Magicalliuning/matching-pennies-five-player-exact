@@ -454,3 +454,10 @@ OMA.S_matching_pennies_pairwise_shared_dice.Seven.Equal.common   [propext, Class
 OMA.S_matching_pennies_pairwise_shared_dice.Seven.Equal.strict_order   [propext, Classical.choice, Quot.sound]
 OMA.S_matching_pennies_pairwise_shared_dice.Seven.Least.unequal_tip   [propext, Classical.choice, Quot.sound]
 OMA.S_matching_pennies_pairwise_shared_dice.Seven.seven_unequal_iff   [propext, Classical.choice, Quot.sound]
+
+Fresh extension build on the verified base, 20261229, UTC+08. Checked modules: Rebalance, HighTriangle, TipTest, CheckTip
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Rebalance.improve   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Rebalance.trials_iff   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Rebalance.necessary   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Rebalance.from_game   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.seven_screened_iff   [propext, Classical.choice, Quot.sound]
