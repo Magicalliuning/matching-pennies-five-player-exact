@@ -59,3 +59,7 @@ lean -j1 -M6144 -o OddsNear.olean OddsNear.lean
 lean -j1 -M6144 -o OddsGame.olean OddsGame.lean
 lean -j1 -M6144 -o OddsResult.olean OddsResult.lean
 lean -j1 -M6144 -o CheckOdds.olean CheckOdds.lean
+lean -j1 -M6144 -o ResidualGraph.olean ResidualGraph.lean
+lean -j1 -M6144 -o ResidualNet.olean ResidualNet.lean
+lean -j1 -M6144 -o ResidualWitness.olean ResidualWitness.lean
+lean -j1 -M6144 -o CheckResidual.olean CheckResidual.lean

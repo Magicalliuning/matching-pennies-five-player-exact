@@ -2,6 +2,8 @@
 
 For the seven-player specialization of the [refined question](https://lefttosolve.com/p/matching-pennies-pairwise-shared-dice), the exact value is still open. The results below include the full measurable game, with all 21 independent dice and conditionally independent private randomization. The upper bound does not use the external five-player certificates.
 
+Start with the [explicit residual witness](#an-explicit-residual-witness) for the current reduction. The results below are cumulative.
+
 ## Bounds
 
 Write $H,T$ for the two probabilities of unanimity, and $v_7$ for the supremum of their minimum. For $r$ in the open unit interval satisfying $4r^7=(1-r)^4(1+2r)^3$, put $p=2r^2/(1+r)$. We prove
@@ -89,3 +91,17 @@ then $v_7\le V$. Thus every such pair of spokes in a minimal-live strict counter
 The proof uses $t=(x+y)/2$ and retains the product defect $t^2-xy$. Under the displayed hypothesis the defect is at most $1/40000$. [OddsShape](src/OddsShape.lean) bounds the high and low conditional response means separately. [Two kernel-checked trees](src/OddsTree.lean) have 549 leaves for $q>1/20$ and 107 for $q\le1/20$, where $q^2=a_0/a_1$. [OddsBudget](src/OddsBudget.lean) and [OddsReduce](src/OddsReduce.lean) leave a tilted comparison or a central region. [OddsTilt](src/OddsTilt.lean) rules out the former. [OddsCentral](src/OddsCentral.lean) and [OddsNear](src/OddsNear.lean) bring the latter into the harmonic-mean tangent estimate. [OddsGame](src/OddsGame.lean) and [CheckOdds](src/CheckOdds.lean) connect the argument to the seven-player statement.
 
 The further upper bound for more widely separated biases and the case without a degree-two vertex are open. The general odd-player problem remains open as well.
+
+## An explicit residual witness
+
+[Residual.seven_iff_no_witness](src/ResidualWitness.lean) equates the original seven-player equality to the nonexistence of a witness. The predicate [Residual.Network](src/ResidualNet.lean) uses Boolean response tables, real input biases and a real multiplier. Its tests refer to finite input masses and response events. It has no assumption of global optimality and contains no reference to the unknown game value. The auxiliary variables for the triangle tests satisfy explicit mass equations. Real biases remain continuous, so this is not a finite enumeration.
+
+The forward construction in [extract](src/ResidualWitness.lean) passes from a measurable improvement to an optimal table of minimum live support and records necessary conditions. In the other direction [realize and lift](src/ResidualWitness.lean) threshold each incident uniform die at its bias and apply the supplied Boolean response. That measurable profile has both success probabilities exactly equal to the finite head polynomial. Thus strict improvement by such a witness directly refutes the benchmark. A table failing a test need not itself be optimal.
+
+[ResidualGraph](src/ResidualGraph.lean) splits the search into three cases.
+
+1. A degree-two vertex has forced-colour odds separated by a factor strictly greater than $26/25$. Its neighbour on the higher-probability side has at least four live inputs.
+2. There is a single isolated pair. Each of the five other players has at least three live inputs, and the full network has at least nine live edges.
+3. All seven players have at least three live inputs, hence there are at least eleven live edges.
+
+The split applies to a witness obtained from a strict improvement. None of these three cases has been completely excluded. [CheckResidual](src/CheckResidual.lean) includes the exact type check and axiom queries.
