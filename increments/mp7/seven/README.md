@@ -2,7 +2,7 @@
 
 For the seven-player specialization of the [refined question](https://lefttosolve.com/p/matching-pennies-pairwise-shared-dice), the exact value is still open. The results below include the full measurable game, with all 21 independent dice and conditionally independent private randomization. The upper bound does not use the external five-player certificates.
 
-See the [latest product bound](#unconditional-product-bound-of-5780) and [residual restrictions](#external-edges-when-the-spoke-product-is-small). The results below are cumulative.
+See the [latest product bound](#unconditional-product-bound-of-5780) and [residual restrictions](#intervals-for-the-two-spoke-probabilities). The results below are cumulative.
 
 ## Bounds
 
@@ -212,3 +212,19 @@ $$128 HT\le 57/80,\qquad 0.069549009835414900077725332562511 < v_7 < 0.074609.$$
 For a vertex with all impacts at most $1/8$, use the cylinder comparison with threshold $3249/25600=(57/80)^2/4$. For the two ratios $L,D$ let $A=(1/8)/(LD)$. In the nontrivial regime $1/8<A\le1$. When the unfavourable input probability $q\le1/4$, the changed probability is at most $4q^2 A$. The inequality $(1-4q)(8A-1)\ge0$ gives the amplification coefficient $8/7$, which works on the larger input probabilities as well. See [ShiftRows](src/ShiftRows.lean), [ShiftScalar](src/ShiftScalar.lean) and [ShiftPoly](src/ShiftPoly.lean).
 
 If every vertex has a larger impact, [Packing.directed](src/PackThree.lean) gives a stronger bound. The three-pair pricing estimate is no longer needed for this argument. Binary domination carries the result to all measurable profiles. See [the 13 axiom queries and explicit types](src/CheckShift.lean). The new modules were rebuilt in a fresh directory on the verified base. The exact value is still open.
+
+## Intervals for the two spoke probabilities
+
+[TipPair.interval](src/TipNetwork.lean) gives the following necessary conditions in the residual degree-two configuration. The two live spokes must be forced to the same colour and the edge joining the neighbours must be free. Write $x,y$ for the probabilities of that colour on the spokes. In a minimum-support optimal representative,
+
+$$x>0.319,\qquad y>0.319,\qquad 0.209<xy<0.821.$$
+
+If $xy\le0.31$, both $x$ and $y$ are strictly below $0.862$. No near-equality assumption on the two biases is needed.
+
+Pair the degree-two vertex with the neighbour on the $x$ spoke by giving them a fair common bit. Pin the other spoke to the forced colour. [TipPair.columns](src/TipPair.lean) shows that, before multiplying by the fair pair probability, the positive column is at least $v_7/(xy)$ and the opposite column is $(1-xs)B$. Here $B$ is the probability of opposite unanimity among the four outside players, and the second neighbour's mean conditional trigger rate is $xs$. Applying the unrestricted $57/80$ product bound to the new seven-player profile gives
+
+$$128v_7^2(1-xs)\le (57/20)xy J,\qquad J=v_7/B=1-xy-(2-x-y)xys.$$
+
+Using $s\le1$, [TipPair.bridge](src/TipInterval.lean) bounds $J/(1-xs)$ by $1-xy+x(1-y)^2/(1-x)$. Both orientations must obey the resulting constraint. [Clash.all_inputs](src/ClashStar.lean) also transfers individual pin bounds to every nonnegative response on a star by positive association. For $xy\le0.31$ the opposite trigger mass at either fixed internal state is at least $(v_7/5000)^4$ times the unconditioned response mean.
+
+[Residual.seven_pair_iff](src/TipNetwork.lean) retains both implications for the original measurable game. [CheckTipPair](src/CheckTipPair.lean) checks the types and axioms. The remaining network cases are open.

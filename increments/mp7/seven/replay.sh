@@ -114,3 +114,8 @@ lean -j1 -M6144 -o ShiftScalar.olean ShiftScalar.lean
 lean -j1 -M6144 -o ShiftRows.olean ShiftRows.lean
 lean -j1 -M6144 -o ShiftBound.olean ShiftBound.lean
 lean -j1 -M6144 -o CheckShift.olean CheckShift.lean
+lean -j1 -M6144 -o ClashStar.olean ClashStar.lean
+lean -j1 -M6144 -o TipPair.olean TipPair.lean
+lean -j1 -M6144 -o TipInterval.olean TipInterval.lean
+lean -j1 -M6144 -o TipNetwork.olean TipNetwork.lean
+lean -j1 -M6144 -o CheckTipPair.olean CheckTipPair.lean
