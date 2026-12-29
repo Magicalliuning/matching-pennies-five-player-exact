@@ -81,3 +81,8 @@ lean -j1 -M6144 -o MajorityPrice.olean MajorityPrice.lean
 lean -j1 -M6144 -o MajorityResult.olean MajorityResult.lean
 lean -j1 -M6144 -o MajorityCount.olean MajorityCount.lean
 lean -j1 -M6144 -o CheckMajority.olean CheckMajority.lean
+lean -j1 -M6144 -o QuarticCert.olean QuarticCert.lean
+lean -j1 -M6144 -o QuarticPair.olean QuarticPair.lean
+lean -j1 -M6144 -o QuarticBlock.olean QuarticBlock.lean
+lean -j1 -M6144 -o QuarticSplit.olean QuarticSplit.lean
+lean -j1 -M6144 -o CheckQuartic.olean CheckQuartic.lean

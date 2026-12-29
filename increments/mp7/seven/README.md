@@ -123,3 +123,15 @@ The four-cycle argument formalizes the idea from [Windmill](../../../docs/Windmi
 On every supported input, reporting either colour requires at least two of the three signals to have that colour. Otherwise the absence of a forced signal gives an opposite unanimous event with which the local response conflicts. [MajorityCylinder](src/MajorityCylinder.lean) bounds the response mass on each of the eight possible subsets. The comparison probability for a live signal of bias $p$ in this interval is $(22p-3)/16$. [MajorityCert](src/MajorityCert.lean) checks the 64 products of the two local bounds by exact polynomial inequalities. They imply $128HT\le619/1000$, strictly below the known lower bound on the optimal product.
 
 For an all-free residual representative, let $m$ be the number of live signals, and $e$ the number of live signals with bias outside $[1/3,2/3]$. Then $m+e\ge14$. The sum counts an extreme signal twice. [MajorityCount](src/MajorityCount.lean) incorporates both this restriction and the joint count of singly forced signals into `Residual.seven_screen_iff`. [CheckMajority](src/CheckMajority.lean) checks the original type and queries the axioms.
+
+## A fourth-moment estimate for a triple and two pairs
+
+Write $K=128HT$ for the seven-player product in the monotone Boolean model. Split the players into a triple and two pairs. For a block $G$ let $X_G,Y_G$ be its two conditional unanimity probabilities after averaging the inputs internal to $G$. For the triple write $D=64E[X_G^2]E[Y_G^2]$ and $F=8E[X_G]E[Y_G]$.
+
+For each pair assume that in at least one direction the product of the probabilities of reporting Heads with the pair signal high and reporting Tails with the signal low is at least $1/8$. Then [Quartic.alternative](src/QuarticSplit.lean) proves the disjunction
+
+$$K^2\le(161/200)D\quad\text{or}\quad K^4\le F^2 D.$$
+
+Indeed the failure of the first inequality forces both pairs to have $16E[X_G^2]E[Y_G^2]>161/200$ by the two-group inequality. The midpoint comparison, [endpoint certificate](src/QuarticCert.lean) and [chord bound](src/QuarticPair.lean) then give $256E[X_G^4]E[Y_G^4]\le1$ for each pair. The remaining estimate follows from [two Cauchy inequalities](src/QuarticBlock.lean) with the shared-input incidence structure.
+
+Suppose in addition that within the triple there are directions $i\to j\to k$ or $i\to j\leftarrow k$ on distinct players, where a direction means the bias times its complement times the probability of copying that signal exceeds $1/8$. The existing triple estimates give $F\le31/50$ and $D\le301/500$. Thus $K^2\le(161/200)(301/500)$, in particular $K<0.697$. This last bound is conditional on the partition and directions. [CheckQuartic](src/CheckQuartic.lean) checks the conclusions, including the binary strategy realized on the original uniform dice.

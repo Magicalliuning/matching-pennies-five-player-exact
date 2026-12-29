@@ -597,3 +597,16 @@ OMA.S_matching_pennies_pairwise_shared_dice.Seven.Majority.size   [propext, Clas
 OMA.S_matching_pennies_pairwise_shared_dice.Seven.Residual.screened   [propext, Classical.choice, Quot.sound]
 OMA.S_matching_pennies_pairwise_shared_dice.Seven.Residual.screen_iff   [propext, Classical.choice, Quot.sound]
 OMA.S_matching_pennies_pairwise_shared_dice.Seven.Residual.seven_screen_iff   [propext, Classical.choice, Quot.sound]
+
+Fresh extension build on the verified base, 20261229, UTC+08. Checked modules: QuarticCert, QuarticPair, QuarticBlock, QuarticSplit, CheckQuartic
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Quartic.verified   [propext]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Quartic.chord   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Quartic.both   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Quartic.mf_formula   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Quartic.control   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Quartic.squeeze   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Quartic.split_fourth   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Quartic.split_bound   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Quartic.alternative   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Quartic.structured   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Quartic.two_duos   [propext, Classical.choice, Quot.sound]
