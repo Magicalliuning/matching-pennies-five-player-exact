@@ -77,3 +77,15 @@ To see the role of deleting two players, write $x,y$ for the two spoke probabili
 $$ (1-x)B_i\le (1-xys)B. $$
 
 If $ys\ge 97/100$, then $B_i-B\le 3xB/(100(1-x))$. Average the second neighbour's response over the free bit and apply the four-player comparison bound to this function. [ExtremeLaw](src/ExtremeLaw.lean) verifies the scalar inequalities. [ExtremePrice](src/ExtremePrice.lean) transfers them back to the two columns, contradicting the known construction. [CheckTrigger](src/CheckTrigger.lean) checks the updated reduction `seven_light_iff`. Other degree-two cases and higher-degree networks remain.
+
+## Separation of the two odds
+
+[Odds.bound and seven_odds_iff](src/OddsResult.lean) apply throughout the open unit interval. Consider an optimal seven-player monotone binary table with minimal live support. Let a degree-two vertex have two spokes forced to the same colour and a free edge joining its neighbours. If $x\le y$ are the two probabilities of the forced colour and
+
+$$\frac{y}{1-y}\le \frac{26}{25}\frac{x}{1-x},$$
+
+then $v_7\le V$. Thus every such pair of spokes in a minimal-live strict counterexample must satisfy $25(y-x)>x(1-y)$. No lower or upper cutoff on either of $x,y$ is assumed. The earlier square $[0.64,0.65]^2$ also excludes some points outside this odds condition.
+
+The proof uses $t=(x+y)/2$ and retains the product defect $t^2-xy$. Under the displayed hypothesis the defect is at most $1/40000$. [OddsShape](src/OddsShape.lean) bounds the high and low conditional response means separately. [Two kernel-checked trees](src/OddsTree.lean) have 549 leaves for $q>1/20$ and 107 for $q\le1/20$, where $q^2=a_0/a_1$. [OddsBudget](src/OddsBudget.lean) and [OddsReduce](src/OddsReduce.lean) leave a tilted comparison or a central region. [OddsTilt](src/OddsTilt.lean) rules out the former. [OddsCentral](src/OddsCentral.lean) and [OddsNear](src/OddsNear.lean) bring the latter into the harmonic-mean tangent estimate. [OddsGame](src/OddsGame.lean) and [CheckOdds](src/CheckOdds.lean) connect the argument to the seven-player statement.
+
+The further upper bound for more widely separated biases and the case without a degree-two vertex are open. The general odd-player problem remains open as well.

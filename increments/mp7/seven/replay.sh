@@ -48,3 +48,14 @@ lean -j1 -M6144 -o ExtremeDrop.olean ExtremeDrop.lean
 lean -j1 -M6144 -o ExtremePrice.olean ExtremePrice.lean
 lean -j1 -M6144 -o ExtremeResult.olean ExtremeResult.lean
 lean -j1 -M6144 -o CheckTrigger.olean CheckTrigger.lean
+lean -j1 -M6144 -o OddsTree.olean OddsTree.lean
+lean -j1 -M6144 -o OddsShape.olean OddsShape.lean
+lean -j1 -M6144 -o OddsBudget.olean OddsBudget.lean
+lean -j1 -M6144 -o OddsWings.olean OddsWings.lean
+lean -j1 -M6144 -o OddsReduce.olean OddsReduce.lean
+lean -j1 -M6144 -o OddsTilt.olean OddsTilt.lean
+lean -j1 -M6144 -o OddsCentral.olean OddsCentral.lean
+lean -j1 -M6144 -o OddsNear.olean OddsNear.lean
+lean -j1 -M6144 -o OddsGame.olean OddsGame.lean
+lean -j1 -M6144 -o OddsResult.olean OddsResult.lean
+lean -j1 -M6144 -o CheckOdds.olean CheckOdds.lean
