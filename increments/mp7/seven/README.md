@@ -105,3 +105,13 @@ The forward construction in [extract](src/ResidualWitness.lean) passes from a me
 3. All seven players have at least three live inputs, hence there are at least eleven live edges.
 
 The split applies to a witness obtained from a strict improvement. None of these three cases has been completely excluded. [CheckResidual](src/CheckResidual.lean) includes the exact type check and axiom queries.
+
+## Four-cycles and counts of forced edges
+
+In a global optimum of minimum live support, a live signal is forced in colour $b$ if every positive-mass unanimous success for $b$ has that signal equal to $b$. There is **no four-cycle forced in the same colour**. In particular each colour forces at most nine live signals. Across the two colours, the number forced in **exactly one** colour is at most ten. A signal forced in both colours is a separate case and must form an isolated pair.
+
+The four-cycle argument formalizes the idea from [Windmill](../../../docs/Windmill.md) and [MixedCore](../../../docs/MixedCore.md) in this repository. The proof uses the success sets and works without a pure AND assumption. In [Alternating](src/Alternating.lean), multiply two opposite probabilities by $t$ and divide the other two by $t$. This preserves the product. The opposite success probability has the form $c+at+b/t$ with $b\ge0$, so at one endpoint of the feasible interval it is at least as high as at $t=1$. The scalar identity does not depend on the number of players. [SquareFaces](src/SquareFaces.lean) and [SquareCorner](src/SquareCorner.lean) justify its hypotheses for the game. The resulting table keeps both probabilities at least as large with strictly fewer live edges.
+
+[SquareCount](src/SquareCount.lean) uses common-neighbour counts and parity at degree three. [SupportCount](src/SupportCount.lean) refines the estimate to $10m\le n^2+7n$ for one such graph with $m$ edges on $n$ nonisolated vertices. For the two graphs of singly forced edges, each graph has a vertex cover outside the support of the other. [ColourCover](src/ColourCover.lean) treats small covers and [ColourCount](src/ColourCount.lean) combines the estimates.
+
+[Residual.seven_no_square_iff](src/SquareResult.lean) adds the four-cycle exclusion and the per-colour bound to the witness test. [CheckSquare](src/CheckSquare.lean) and [CheckColour](src/CheckColour.lean) query the axioms. The combined bound is proved separately for minimal-live optima. These results impose no absolute bound of ten on the total number of live edges, which may include free edges.

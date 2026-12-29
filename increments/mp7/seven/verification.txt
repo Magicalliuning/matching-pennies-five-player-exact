@@ -552,3 +552,34 @@ OMA.S_matching_pennies_pairwise_shared_dice.Seven.Residual.extract   [propext, C
 OMA.S_matching_pennies_pairwise_shared_dice.Seven.Residual.counter_iff   [propext, Classical.choice, Quot.sound]
 OMA.S_matching_pennies_pairwise_shared_dice.Seven.Residual.residual_iff   [propext, Classical.choice, Quot.sound]
 OMA.S_matching_pennies_pairwise_shared_dice.Seven.Residual.seven_iff_no_witness   [propext, Classical.choice, Quot.sound]
+
+Fresh extension build on the verified base, 20261229, UTC+08. Checked modules: Alternating, SquarePins, SquareFaces, SquareCorner, SquareCount, SquareResult, CheckSquare
+SharedDice.Alternating.expand   [propext, Classical.choice, Quot.sound]
+SharedDice.Alternating.remove   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.SquareEdges.realize   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.SquareEdges.positive_column   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.SquareEdges.opposite_corner   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.SquareEdges.impossible   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.SquareCount.thin   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.SquareCount.induced_even   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.SquareCount.count   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.SquareCount.forced_card   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Residual.square_extract   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Residual.square_iff   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Residual.seven_no_square_iff   [propext, Classical.choice, Quot.sound]
+
+Fresh extension build on the verified base, 20261229, UTC+08. Checked modules: SupportCount, ColourCover, ColourCount, CheckColour
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.SquareCount.local_walk   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.SquareCount.support_count   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.SquareCount.cover_one   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.SquareCount.cover_two   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.SquareCount.counts   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.SquareCount.joint   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.SquareCount.cover_other   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.SquareCount.count_once   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.SquareCount.total_once   [propext, Classical.choice, Quot.sound]
+
+Full author-side replay of commit f45c7f2ab9e461222d19f35c50b5dcc0e938e286 from a clean Git archive
+2026-12-29, UTC+08. Public seven/replay.sh completed, then the standalone R2.H1 file passed.
+535 axiom query results across that replay used only propext, Classical.choice and Quot.sound.
+The subsequent four-cycle and counting results above were checked in fresh extension directories.

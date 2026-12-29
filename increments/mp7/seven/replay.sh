@@ -63,3 +63,14 @@ lean -j1 -M6144 -o ResidualGraph.olean ResidualGraph.lean
 lean -j1 -M6144 -o ResidualNet.olean ResidualNet.lean
 lean -j1 -M6144 -o ResidualWitness.olean ResidualWitness.lean
 lean -j1 -M6144 -o CheckResidual.olean CheckResidual.lean
+lean -j1 -M6144 -o Alternating.olean Alternating.lean
+lean -j1 -M6144 -o SquarePins.olean SquarePins.lean
+lean -j1 -M6144 -o SquareFaces.olean SquareFaces.lean
+lean -j1 -M6144 -o SquareCorner.olean SquareCorner.lean
+lean -j1 -M6144 -o SquareCount.olean SquareCount.lean
+lean -j1 -M6144 -o SquareResult.olean SquareResult.lean
+lean -j1 -M6144 -o CheckSquare.olean CheckSquare.lean
+lean -j1 -M6144 -o SupportCount.olean SupportCount.lean
+lean -j1 -M6144 -o ColourCover.olean ColourCover.lean
+lean -j1 -M6144 -o ColourCount.olean ColourCount.lean
+lean -j1 -M6144 -o CheckColour.olean CheckColour.lean
