@@ -2,7 +2,7 @@
 
 For the seven-player specialization of the [refined question](https://lefttosolve.com/p/matching-pennies-pairwise-shared-dice), the exact value is still open. The results below include the full measurable game, with all 21 independent dice and conditionally independent private randomization. The upper bound does not use the external five-player certificates.
 
-See the [latest product bound](#unconditional-product-bound-of-5780) and [residual restrictions](#exact-identification-of-passing-pairs). The results below are cumulative.
+See the [latest product bound](#the-half-bound-for-the-squared-normalized-product) and [residual restrictions](#exact-identification-of-passing-pairs). The results below are cumulative.
 
 ## Bounds
 
@@ -238,3 +238,21 @@ The key issue is that the tested pair need not already have a live common bit. [
 If a tested endpoint $i$ has live degree at least two, delete all its incident live edges and add the test pair. Every former neighbour of $i$ has another live edge by minimality. The new set still covers everyone and is strictly smaller. Average the surviving five rows over the deleted players' incident signals. Each of these external bits is visible to at most one survivor, so both outside unanimity probabilities are preserved. [StrictPair.strict](src/SupportPair.lean) applies sparse domination to the resulting randomized profile with the two tested players sharing one bit. Passing would contradict minimality. The remaining degree-one cases and the converse for isolated edges follow from the projection and cut conditions.
 
 Consequently a strict counterexample with no isolated pair can be chosen terminal already on all seven players. This does not exclude such terminal networks. [Residual.seven_strict_iff](src/StrictNetwork.lean) adds the exact pair characterization to the original two-way reduction. The [replay script](replay.sh) also uses the three files in the sibling signed-pairs directory listed in [signed.SHA256SUMS](signed.SHA256SUMS). See [type and axiom checks](src/CheckStrict.lean).
+
+## The half bound for the squared normalized product
+
+[Seven.measurable_half, Seven.value_half and Seven.interval_half](src/HalfBound.lean) hold for the full measurable game with independent private randomization. They improve the previous $57/80$ product bound.
+
+$$ (128HT)^2\le 1/2,\qquad 32768 v_7^4\le1,\qquad 0.069549009835414900077725332562511<v_7<0.0743254447. $$
+
+The benchmark remains strictly below this upper bound. If every vertex of the dominating binary network has a direction, [Packing.directed](src/PackThree.lean) already gives $(128HT)^2\le0.48461$. The new argument covers a vertex at which every input has impact at most $1/8$.
+
+Take opposite response masses $x\le y$ in two cylinders with probabilities $a,b$. Let $L=x^2/a$, $D=y^2/b$ and $u=LD$. Only $u>1/8$ needs consideration. The cylinders then depend on disjoint input sets. In particular $x+y\le a+b-ab$. The [scalar bounds](src/HalfSep.lean) give $a<1/2$, $D\le(1-x)^2$ and $u\le a(1-a)^2\le4/27$.
+
+The comparison law keeps the larger column's local bound $D$. To achieve the desired smaller-column bound the other cylinder must grow from $a$ to at least $8ua$. Take its two smallest input probabilities $p\le q$, padding with one probability of one if needed, and write $a=pq(1-r)$. [Half.product](src/HalfProduct.lean) proves the required growth.
+
+* For $a<1/3$ the previous one-input potential suffices at the new threshold. For $a\ge1/3$ the [remaining deficit](src/HalfBase.lean) in relative growth is at most $17/1000$.
+* If $r\ge1/40$, each other input of probability $w$ satisfies $a\le w^3$. Thus $8a(1-w)\le27/32$. The [quadratic bound](src/HalfExtra.lean) on its adjusted failure probability supplies a bonus which [sums over the remaining inputs](src/HalfMultiply.lean) to cover the deficit.
+* If $r\le1/40$, [Half.two_impact](src/HalfJoint.lean) uses both large failure probabilities simultaneously. Monotonicity implies that the mass for both required signals is at most the impact of the first plus $p$ times the response mass for the second. Consequently $x\le pq(1-y)+(1+p)/8$. For $z=\sqrt{pq}$ this implies $x\le z^2(1-y)+(1+z)/8$. A [seven-leaf polynomial certificate](src/HalfGrid.lean) and [the separation inequality](src/HalfTwo.lean) give $8u\le4-9z/2+5r$. [Half.secant](src/HalfMultiply.lean) controls the two leading factors and the remaining inputs cover the term from $r$.
+
+[Half.tight_lift](src/HalfLift.lean) applies the argument to every cylinder. [CheckHalf](src/CheckHalf.lean) checks the original types and 22 axiom queries. The proof uses no floating-point search assumptions.

@@ -130,3 +130,16 @@ lean -j1 -M6144 -o SignedPeel.olean SignedPeel.lean
 lean -j1 -M6144 -o StrictPass.olean StrictPass.lean
 lean -j1 -M6144 -o StrictNetwork.olean StrictNetwork.lean
 lean -j1 -M6144 -o CheckStrict.olean CheckStrict.lean
+lean -j1 -M6144 -o HalfBase.olean HalfBase.lean
+lean -j1 -M6144 -o HalfSep.olean HalfSep.lean
+lean -j1 -M6144 -o HalfLeg.olean HalfLeg.lean
+lean -j1 -M6144 -o HalfGrid.olean HalfGrid.lean
+lean -j1 -M6144 -o HalfTwo.olean HalfTwo.lean
+lean -j1 -M6144 -o HalfJoint.olean HalfJoint.lean
+lean -j1 -M6144 -o HalfExtra.olean HalfExtra.lean
+lean -j1 -M6144 -o HalfMultiply.olean HalfMultiply.lean
+lean -j1 -M6144 -o HalfSplit.olean HalfSplit.lean
+lean -j1 -M6144 -o HalfProduct.olean HalfProduct.lean
+lean -j1 -M6144 -o HalfLift.olean HalfLift.lean
+lean -j1 -M6144 -o HalfBound.olean HalfBound.lean
+lean -j1 -M6144 -o CheckHalf.olean CheckHalf.lean

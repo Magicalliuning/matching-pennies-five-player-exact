@@ -4,7 +4,8 @@ Research by Liuning Peng (@Magicalliuning) with OpenAI Codex assistance in analy
 
 * [Directed pairs and triples](odd-packing/) extends the graph classification to arbitrary finite odd sets.
 * [Signed pair deletion for all team sizes](signed-pairs/) gives a two-way reduction from the measurable game and shows why deletion tests must be recomputed.
-* [Unrestricted seven-player upper bound](seven/#unconditional-product-bound-of-5780) gives 128 HT ≤ 57/80 and v₇ < 0.074609.
+* [Unrestricted seven-player upper bound](seven/#the-half-bound-for-the-squared-normalized-product) gives (128 HT)² ≤ 1/2 and v₇ < 0.0743254447.
+* [Previous product bound](seven/#unconditional-product-bound-of-5780) gives 128 HT ≤ 57/80 and v₇ < 0.074609.
 * [Earlier seven-player upper bound](upper-715/) gives 128 HT ≤ 143/200 and v₇ < 0.0747392.
 * [Previous seven-player upper bound](upper-1439/) proves 128 HT ≤ 1439/2000 and v₇ < 0.074974 for the full measurable game.
 * [Three biased inputs](middle-third/) proves a normalized product bound of 0.615 for a majority vertex in the middle third, for arbitrary team size.
