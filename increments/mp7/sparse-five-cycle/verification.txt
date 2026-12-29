@@ -1,0 +1,775 @@
+Duration: 3m9s
+Command exited with code 0.
+
+Command output:
+BASE_OLEANS_COUNT=438
+GOT_LOCK=cpu-9
+Staging in /tmp/tmp.5PzjrSbRH8
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+StrictCover
+StrictEntropy
+CliqueFive
+SurvivorCover
+Orphan
+HallSparse
+TriMatch
+TriMatch.lean:87:25: warning: Try `simp at h10_11` instead of `simpa using h10_11`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+TriMatch.lean:89:25: warning: Try `simp at h01_11` instead of `simpa using h01_11`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+TriMatch.lean:91:25: warning: Try `simp at h01_11` instead of `simpa using h01_11`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+TriMatch.lean:93:25: warning: Try `simp at h00_01` instead of `simpa using h00_01`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+TriMatch.lean:94:25: warning: Try `simp at h00_01` instead of `simpa using h00_01`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+TriMatch.lean:95:25: warning: Try `simp at h00_01` instead of `simpa using h00_01`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+TriMatch.lean:96:25: warning: Try `simp at h00_01` instead of `simpa using h00_01`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+TriMatch.lean:97:25: warning: Try `simp at h00_10` instead of `simpa using h00_10`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+TriMatch.lean:98:25: warning: Try `simp at h00_10` instead of `simpa using h00_10`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+TriMatch.lean:99:25: warning: Try `simp at h10_11` instead of `simpa using h10_11`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+TriMatch.lean:466:19: warning: This simp argument is unused:
+  c0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [c1, Fintype.sum_bool, prob, x0, x1, x2, Bool.false_eq_true, ↓reduceIte]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TriMatch.lean:470:19: warning: This simp argument is unused:
+  c0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [c1, Fintype.sum_bool, prob, x0, x1, x2, Bool.false_eq_true, ↓reduceIte]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TriMatch.lean:481:40: warning: This simp argument is unused:
+  Fintype.sum_bool
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [c0, c1, c2, prob, x0, x1, x2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TriMatch.lean:482:40: warning: This simp argument is unused:
+  Fintype.sum_bool
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [c0, c1, c2, prob, x0, x1, x2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TriMatch.lean:486:40: warning: This simp argument is unused:
+  Fintype.sum_bool
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [c0, c1, c2, prob, x0, x1, x2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TriMatch.lean:487:40: warning: This simp argument is unused:
+  Fintype.sum_bool
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [c0, c1, c2, prob, x0, x1, x2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TriMatch.lean:492:98: warning: This simp argument is unused:
+  zero_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [c0, c1, c2, Fintype.sum_bool, prob, Bool.false_eq_true, ↓reduceIte, Bool.and_self, Bool.and_false,
+    Bool.false_and, mul_one, mul_zero, zero_mul, add_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TriMatch.lean:496:41: warning: This simp argument is unused:
+  add_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [c0, c1, c2, Fintype.sum_bool, prob, Bool.false_eq_true, ↓reduceIte, Bool.and_self, Bool.and_false,
+    Bool.false_and, sub_self, sub_zero, mul_one, mul_zero, zero_mul, zero_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TriMatch.lean:505:40: warning: This simp argument is unused:
+  Fintype.sum_bool
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [c0, c1, c2, prob, x0, x1, x2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TriMatch.lean:505:72: warning: This simp argument is unused:
+  x2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [c0, c1, c2, Fintype.sum_bool, prob, x0, x1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TriMatch.lean:507:40: warning: This simp argument is unused:
+  Fintype.sum_bool
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [c0, c1, c2, prob, x0, x1, x2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TriMatch.lean:507:72: warning: This simp argument is unused:
+  x2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [c0, c1, c2, Fintype.sum_bool, prob, x0, x1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TriMatch.lean:518:20: warning: This simp argument is unused:
+  c1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [c0, c2, Fintype.sum_bool, prob, x0, x1, x2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TriMatch.lean:518:28: warning: This simp argument is unused:
+  Fintype.sum_bool
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [c0, c1, c2, prob, x0, x1, x2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TriMatch.lean:520:20: warning: This simp argument is unused:
+  c1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [c0, c2, Fintype.sum_bool, prob, x0, x1, x2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TriMatch.lean:520:28: warning: This simp argument is unused:
+  Fintype.sum_bool
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [c0, c1, c2, prob, x0, x1, x2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TriMatch.lean:526:16: warning: This simp argument is unused:
+  c0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [c1, c2, Fintype.sum_bool, prob, x0, x1, x2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TriMatch.lean:526:28: warning: This simp argument is unused:
+  Fintype.sum_bool
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [c0, c1, c2, prob, x0, x1, x2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TriMatch.lean:528:16: warning: This simp argument is unused:
+  c0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [c1, c2, Fintype.sum_bool, prob, x0, x1, x2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TriMatch.lean:528:28: warning: This simp argument is unused:
+  Fintype.sum_bool
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [c0, c1, c2, prob, x0, x1, x2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TriMatch.lean:566:19: warning: This simp argument is unused:
+  c0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [c1, Fintype.sum_bool, prob, x0, x1, x2, Bool.false_eq_true, ↓reduceIte]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TriMatch.lean:569:19: warning: This simp argument is unused:
+  c0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [c1, Fintype.sum_bool, prob, x0, x1, x2, Bool.false_eq_true, ↓reduceIte]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TriMatch.lean:581:20: warning: This simp argument is unused:
+  c1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [c0, c2, Fintype.sum_bool, prob, x0, x1, x2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TriMatch.lean:581:28: warning: This simp argument is unused:
+  Fintype.sum_bool
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [c0, c1, c2, prob, x0, x1, x2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TriMatch.lean:583:20: warning: This simp argument is unused:
+  c1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [c0, c2, Fintype.sum_bool, prob, x0, x1, x2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TriMatch.lean:583:28: warning: This simp argument is unused:
+  Fintype.sum_bool
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [c0, c1, c2, prob, x0, x1, x2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TriMatch.lean:587:16: warning: This simp argument is unused:
+  c0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [c1, c2, Fintype.sum_bool, prob, x0, x1, x2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TriMatch.lean:587:28: warning: This simp argument is unused:
+  Fintype.sum_bool
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [c0, c1, c2, prob, x0, x1, x2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TriMatch.lean:589:16: warning: This simp argument is unused:
+  c0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [c1, c2, Fintype.sum_bool, prob, x0, x1, x2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TriMatch.lean:589:28: warning: This simp argument is unused:
+  Fintype.sum_bool
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [c0, c1, c2, prob, x0, x1, x2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TriMatch.lean:619:40: warning: This simp argument is unused:
+  Fintype.sum_bool
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [c0, c1, c2, prob, x0, x1, x2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TriMatch.lean:620:40: warning: This simp argument is unused:
+  Fintype.sum_bool
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [c0, c1, c2, prob, x0, x1, x2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TriMatch.lean:625:40: warning: This simp argument is unused:
+  Fintype.sum_bool
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [c0, c1, c2, prob, x0, x1, x2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TriMatch.lean:626:40: warning: This simp argument is unused:
+  Fintype.sum_bool
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [c0, c1, c2, prob, x0, x1, x2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TriMatch.lean:642:93: warning: This simp argument is unused:
+  zero_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [c0, c1, c2, Fintype.sum_bool, prob, Bool.false_eq_true, ↓reduceIte, Bool.or_self, Bool.or_true,
+    Bool.true_or, mul_one, mul_zero, zero_mul, add_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+TriMatch.lean:649:41: warning: This simp argument is unused:
+  add_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [c0, c1, c2, Fintype.sum_bool, prob, Bool.false_eq_true, ↓reduceIte, Bool.or_self, Bool.or_true,
+    Bool.true_or, sub_self, sub_zero, mul_one, mul_zero, zero_mul, zero_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+LeafPeel
+CycleFive
+CycleFive.lean:320:35: warning: Variable name `h3` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h3
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+CycleFive.lean:489:15: warning: This simp argument is unused:
+  Equiv.piCongrLeft'_symm_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [e]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+CycleFive.lean:496:15: warning: This simp argument is unused:
+  Equiv.piCongrLeft'_symm_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [e]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+CycleFive.lean:549:43: warning: This simp argument is unused:
+  Fintype.sum_bool
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [c5H_AAAAA, Fin.prod_univ_five, gate]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+CycleFive.lean:552:32: warning: This simp argument is unused:
+  Fintype.sum_bool
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Fin.prod_univ_five, gate]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+CycleFive.lean:560:32: warning: This simp argument is unused:
+  Fintype.sum_bool
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Fin.prod_univ_five, gate]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+CycleFive.lean:564:32: warning: This simp argument is unused:
+  Fintype.sum_bool
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Fin.prod_univ_five, gate]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+CycleFive.lean:572:32: warning: This simp argument is unused:
+  Fintype.sum_bool
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Fin.prod_univ_five, gate]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+CycleFive.lean:576:32: warning: This simp argument is unused:
+  Fintype.sum_bool
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Fin.prod_univ_five, gate]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+CycleFive.lean:584:32: warning: This simp argument is unused:
+  Fintype.sum_bool
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Fin.prod_univ_five, gate]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+CycleFive.lean:588:32: warning: This simp argument is unused:
+  Fintype.sum_bool
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Fin.prod_univ_five, gate]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+CycleFive.lean:892:26: warning: This simp argument is unused:
+  show ¬(k = k + 4) by fin_cases k <;> decide
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hc4, d_k]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+CycleFive.lean:1467:53: warning: This simp argument is unused:
+  Fintype.sum_bool
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [prob]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+CycleFive.lean:1118:8: warning: Unused tactic linter: `congr 1` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+CycleFive.lean:1121:8: warning: Unused tactic linter: `congr 1` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+CycleFive.lean:1124:8: warning: Unused tactic linter: `congr 1` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+CycleFive.lean:1127:8: warning: Unused tactic linter: `congr 1` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+CycleFive.lean:1130:8: warning: Unused tactic linter: `congr 1` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+CycleFive.lean:1493:34: warning: Variable name `ho` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ho
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+CycleFive.lean:1493:47: warning: Variable name `hn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+CheckSparse
+@Seven.StrictPair.strict_cover : ∀ {p q : Seven.Bias} {t : Seven.Tab} {w : ℝ} {d : Seven.Axis},
+  Seven.Least p t (value 7) w →
+    Seven.StrictPair.Fits p d q →
+      ∀ (g : Seven.Tab) (a : ↑BinaryReduction.I), Information.floorPay q g (↑d)ᶜ 1 ↑a < value 7
+@Seven.StrictPair.dense_fits : ∀ {p : Seven.Bias},
+  12 ≤ (BinaryReduction.Rigidity.live p).card → ∀ (d : Seven.Axis) (q : Seven.Bias), Seven.StrictPair.Fits p d q
+@Information.update_live : ∀ {n : ℕ} {P Q : BinaryReduction.Outcome n → ℝ} {u q : Die n → ↑BinaryReduction.I},
+  Information.Law P →
+    Information.Law Q →
+      Information.Supported P (BinaryReduction.mass u) →
+        Information.Supported Q (BinaryReduction.mass u) →
+          ∀ (s : ↑BinaryReduction.I),
+            (∀ (e : Die n),
+                ↑(q e) = Information.mix (↑s) (Information.marginal P e true) (Information.marginal Q e true)) →
+              BinaryReduction.Rigidity.live q ⊆ BinaryReduction.Rigidity.live u
+@Seven.StrictPair.strict_price : ∀ {p u : Seven.Bias} {t : Seven.Tab} {w : ℝ} {d : Seven.Axis} {P Q : Seven.Roll → ℝ},
+  Seven.Least p t (value 7) w →
+    Seven.StrictPair.Fits p d u →
+      Information.Law P →
+        Information.Law Q →
+          Information.Supported P (BinaryReduction.mass u) →
+            Information.Supported Q (BinaryReduction.mass u) →
+              Information.Hits (↑d)ᶜ P Q → ∃ s ∈ Set.Ioo 0 1, -Real.log (value 7) < Information.price P Q 1 s
+@Seven.StrictPair.strict_gain : ∀ {p u : Seven.Bias} {t g : Seven.Tab} {w : ℝ} {d : Seven.Axis},
+  Seven.Least p t (value 7) w →
+    Seven.StrictPair.Fits p d u →
+      BinaryReduction.Admissible g →
+        0 < SignedPair.col u g (↑d)ᶜ true →
+          0 < SignedPair.col u g (↑d)ᶜ false →
+            have P := Information.post u g (↑d)ᶜ true;
+            have Q := Information.post u g (↑d)ᶜ false;
+            ∀ r ∈ Set.Ioo 0 1,
+              Information.floorPay u g (↑d)ᶜ 1 r *
+                  Real.exp (Information.gain 1 (Information.gap u P Q r) (Information.contrast P Q)) <
+                value 7
+@Seven.StrictPair.dense_price : ∀ {p : Seven.Bias} {t : Seven.Tab} {w : ℝ} {d : Seven.Axis} {P Q : Seven.Roll → ℝ},
+  Seven.Least p t (value 7) w →
+    12 ≤ (BinaryReduction.Rigidity.live p).card →
+      Information.Law P →
+        Information.Law Q →
+          Information.Hits (↑d)ᶜ P Q → ∃ s ∈ Set.Ioo 0 1, -Real.log (value 7) < Information.price P Q 1 s
+@Seven.StrictPair.sparse_five : ∀ {p u : Seven.Bias} {d e : Seven.Axis},
+  11 ≤ (BinaryReduction.Rigidity.live p).card →
+    e ∈ Seven.internal (↑d)ᶜ → e ∉ BinaryReduction.Rigidity.live u → Seven.StrictPair.Fits p d u
+@Seven.StrictPair.equality_graph : ∀ {p u : Seven.Bias} {t : Seven.Tab} {w : ℝ} {d : Seven.Axis},
+  Seven.Least p t (value 7) w →
+    11 ≤ (BinaryReduction.Rigidity.live p).card →
+      ∀ (g : Seven.Tab) (a : ↑BinaryReduction.I),
+        value 7 ≤ Information.floorPay u g (↑d)ᶜ 1 ↑a →
+          (BinaryReduction.Rigidity.live p).card = 11 ∧ Seven.internal (↑d)ᶜ ⊆ BinaryReduction.Rigidity.live u
+@Seven.StrictPair.equality_laws : ∀ {p : Seven.Bias} {t : Seven.Tab} {w : ℝ} {d : Seven.Axis} {P Q : Seven.Roll → ℝ},
+  Seven.Least p t (value 7) w →
+    11 ≤ (BinaryReduction.Rigidity.live p).card →
+      Information.Law P →
+        Information.Law Q →
+          Information.Hits (↑d)ᶜ P Q →
+            (∀ s ∈ Set.Ioo 0 1, Information.price P Q 1 s ≤ -Real.log (value 7)) →
+              (BinaryReduction.Rigidity.live p).card = 11 ∧
+                ∀ e ∈ Seven.internal (↑d)ᶜ,
+                  ∀ (b : Bool), 0 < Information.marginal P e b ∨ 0 < Information.marginal Q e b
+@Seven.StrictPair.fit_iff : ∀ {p u : Seven.Bias} {d : Seven.Axis},
+  9 ≤ (BinaryReduction.Rigidity.live p).card →
+    (Seven.StrictPair.Fits p d u ↔ (Seven.StrictPair.shared d u).card + 1 < (BinaryReduction.Rigidity.live p).card)
+@Seven.StrictPair.equality_size : ∀ {p u : Seven.Bias} {t : Seven.Tab} {w : ℝ} {d : Seven.Axis},
+  Seven.Least p t (value 7) w →
+    9 ≤ (BinaryReduction.Rigidity.live p).card →
+      ∀ (g : Seven.Tab) (a : ↑BinaryReduction.I),
+        value 7 ≤ Information.floorPay u g (↑d)ᶜ 1 ↑a →
+          (BinaryReduction.Rigidity.live p).card ≤ (Seven.StrictPair.shared d u).card + 1
+@Seven.StrictPair.orphan : ∀ {u : Seven.Bias} {i : Seven.Player} {S : Seven.Team},
+  Seven.Wire.IsolatedFrom u i S →
+    Finset.card S = 4 → ∀ (g : Seven.Tab) (a : ↑BinaryReduction.I), Information.floorPay u g (insert i S) 1 ↑a ≤ 1 / 16
+Seven.StrictPair.covers_or_low : ∀ (d : Seven.Axis) (u : Seven.Bias),
+  BinaryReduction.Sparse.Covers (insert d (Seven.StrictPair.shared d u)) ∨
+    ∀ (g : Seven.Tab) (a : ↑BinaryReduction.I), Information.floorPay u g (↑d)ᶜ 1 ↑a ≤ 1 / 16
+@Seven.StrictPair.strict_size : ∀ {p u : Seven.Bias} {t : Seven.Tab} {w : ℝ} {d : Seven.Axis},
+  Seven.Least p t (value 7) w →
+    (Seven.StrictPair.shared d u).card + 1 < (BinaryReduction.Rigidity.live p).card →
+      ∀ (g : Seven.Tab) (a : ↑BinaryReduction.I), Information.floorPay u g (↑d)ᶜ 1 ↑a < value 7
+@Seven.StrictPair.strict_improved : ∀ {p u : Seven.Bias} {t g : Seven.Tab} {w : ℝ} {d : Seven.Axis},
+  Seven.Least p t (value 7) w →
+    (Seven.StrictPair.shared d u).card + 1 < (BinaryReduction.Rigidity.live p).card →
+      BinaryReduction.Admissible g →
+        0 < SignedPair.col u g (↑d)ᶜ true →
+          0 < SignedPair.col u g (↑d)ᶜ false →
+            have P := Information.post u g (↑d)ᶜ true;
+            have Q := Information.post u g (↑d)ᶜ false;
+            ∀ r ∈ Set.Ioo 0 1,
+              Information.floorPay u g (↑d)ᶜ 1 r *
+                  Real.exp (Information.gain 1 (Information.gap u P Q r) (Information.contrast P Q)) <
+                value 7
+@HallSparse.hall_floor_sq_le : ∀ {n k : ℕ} (p : Die n → ↑BinaryReduction.I) (t : BinaryReduction.Table n)
+  {S : Finset (Fin n)},
+  n = S.card + 2 * k →
+    ∀ (a : ↑BinaryReduction.I),
+      HallSparse.HasHallViolation p S → Information.floorPay p t S k ↑a ^ 2 ≤ (1 / 2) ^ (n + 1)
+@HallSparse.hall_lt_value : ∀ {n k : ℕ},
+  Odd n →
+    5 ≤ n →
+      ∀ (p : Die n → ↑BinaryReduction.I) (t : BinaryReduction.Table n) {S : Finset (Fin n)},
+        n = S.card + 2 * k →
+          ∀ (a : ↑BinaryReduction.I), HallSparse.HasHallViolation p S → Information.floorPay p t S k ↑a < value n
+@HallSparse.odd_sparse_classify : ∀ {n m' : ℕ} (p : Die n → ↑BinaryReduction.I) (S : Finset (Fin n)),
+  S.card = 2 * m' + 3 →
+    HallSparse.HallFree p S →
+      (HallSparse.liveIn p S).card ≤ m' + 3 → (HallSparse.liveIn p S).card = m' + 3 ∧ HallSparse.TriMatch p S
+TriMatch.tri_pareto : ∀ (p : Die 3 → ↑BinaryReduction.I) (t : BinaryReduction.Table 3),
+  BinaryReduction.Admissible t →
+    ∃ r ∈ Set.Icc 0 1,
+      BinaryReduction.headPoly p t ≤ r ^ 3 ∧ BinaryReduction.tailPoly p t ≤ (1 - r) ^ 2 * (1 + 2 * r) ∨
+        BinaryReduction.headPoly p t ≤ (1 - r) ^ 2 * (1 + 2 * r) ∧ BinaryReduction.tailPoly p t ≤ r ^ 3
+@TriMatch.col_tri_pareto : ∀ {n : ℕ} (p : Die n → ↑BinaryReduction.I) (t : BinaryReduction.Table n)
+  {T : Finset (Fin n)},
+  T.card = 3 →
+    ∃ r ∈ Set.Icc 0 1,
+      SignedPair.col p t T true ≤ r ^ 3 ∧ SignedPair.col p t T false ≤ (1 - r) ^ 2 * (1 + 2 * r) ∨
+        SignedPair.col p t T true ≤ (1 - r) ^ 2 * (1 + 2 * r) ∧ SignedPair.col p t T false ≤ r ^ 3
+@TriMatch.tri_match_le_greatest : ∀ {n m m' k : ℕ} (p : Die n → ↑BinaryReduction.I) (t : BinaryReduction.Table n)
+  {S : Finset (Fin n)},
+  n = S.card + 2 * k →
+    S.card = 2 * m' + 3 →
+      m = (n - 3) / 2 →
+        HallSparse.TriMatch p S →
+          ∀ (a : ↑BinaryReduction.I) {w : ℝ}, IsGreatest (groupPairsValues m) w → Information.floorPay p t S k ↑a ≤ w
+@TriMatch.odd_liveIn_ge_of_gt : ∀ {n m m' k : ℕ},
+  Odd n →
+    5 ≤ n →
+      ∀ (p : Die n → ↑BinaryReduction.I) (t : BinaryReduction.Table n) {S : Finset (Fin n)},
+        n = S.card + 2 * k →
+          S.card = 2 * m' + 3 →
+            m = (n - 3) / 2 →
+              ∀ {w : ℝ},
+                IsGreatest (groupPairsValues m) w →
+                  ∀ (a : ↑BinaryReduction.I),
+                    w < Information.floorPay p t S k ↑a →
+                      HallSparse.HallFree p S ∧ m' + 4 ≤ (HallSparse.liveIn p S).card
+@TriMatch.witness_card_ge_five : ∀ {n k : ℕ},
+  Odd n →
+    5 ≤ n →
+      ∀ (p : Die n → ↑BinaryReduction.I) (t : BinaryReduction.Table n) {S : Finset (Fin n)},
+        n = S.card + 2 * k →
+          ∀ (a : ↑BinaryReduction.I) {w : ℝ},
+            IsGreatest (groupPairsValues ((n - 3) / 2)) w → w < Information.floorPay p t S k ↑a → 5 ≤ S.card
+@TriMatch.odd_global_edges_ge : ∀ {n : ℕ},
+  Odd n →
+    5 ≤ n →
+      ∀ (p : Die n → ↑BinaryReduction.I) (t : BinaryReduction.Table n) {w : ℝ},
+        IsGreatest (groupPairsValues ((n - 3) / 2)) w →
+          w < min (BinaryReduction.headPoly p t) (BinaryReduction.tailPoly p t) →
+            HallSparse.HallFree p Finset.univ ∧ (n - 3) / 2 + 4 ≤ (BinaryReduction.Rigidity.live p).card
+@TriMatch.seven_counter_edges_ge : ∀ {p : Seven.Bias} {t : Seven.Tab} {w : ℝ},
+  Seven.Least p t (value 7) w →
+    ¬IsGreatest (groupPairsValues 2) (value 7) →
+      HallSparse.HallFree p Finset.univ ∧ 6 ≤ (BinaryReduction.Rigidity.live p).card
+@TriMatch.seven_strict_sparse : ∀ {p u : Seven.Bias} {t g : Seven.Tab} {w : ℝ} {d : Seven.Axis},
+  Seven.Least p t (value 7) w →
+    ∀ (a : ↑BinaryReduction.I),
+      HallSparse.HasHallViolation u (↑d)ᶜ ∨
+          (Seven.StrictPair.shared d u).card + 1 < (BinaryReduction.Rigidity.live p).card →
+        Information.floorPay u g (↑d)ᶜ 1 ↑a < value 7
+@TriMatch.seven_five_pair_window : ∀ {p u : Seven.Bias} {t g : Seven.Tab} {w : ℝ} {d : Seven.Axis},
+  Seven.Least p t (value 7) w →
+    ¬IsGreatest (groupPairsValues 2) (value 7) →
+      ∀ (a : ↑BinaryReduction.I),
+        value 7 ≤ Information.floorPay u g (↑d)ᶜ 1 ↑a →
+          6 ≤ (BinaryReduction.Rigidity.live p).card ∧
+            (BinaryReduction.Rigidity.live p).card ≤ 11 ∧
+              5 ≤ (Seven.StrictPair.shared d u).card ∧
+                (Seven.StrictPair.shared d u).card ≤ 10 ∧
+                  (BinaryReduction.Rigidity.live p).card ≤ (Seven.StrictPair.shared d u).card + 1 ∧
+                    HallSparse.HallFree u (↑d)ᶜ
+@LeafPeel.leaf_pair_bound : ∀ {n : ℕ} (p : Die n → ↑BinaryReduction.I) (t : BinaryReduction.Table n)
+  {S : Finset (Fin n)} {a b : Fin n},
+  a ∈ S →
+    b ∈ S →
+      a ≠ b →
+        HallSparse.adjSet p S a = {b} →
+          have α := ⟨BinaryReduction.Rigidity.avg p fun z => BinaryReduction.face true (t a fun d => z ↑d), ⋯⟩;
+          ∀ (bl : Bool),
+            SignedPair.col p t S bl ≤ BinaryReduction.Rigidity.prob α bl * SignedPair.col p t (S \ {a, b}) bl
+@LeafPeel.leaf_peel : ∀ {n k : ℕ} (p : Die n → ↑BinaryReduction.I) (t : BinaryReduction.Table n) {S : Finset (Fin n)}
+  {a b : Fin n},
+  a ∈ S →
+    b ∈ S →
+      a ≠ b →
+        HallSparse.adjSet p S a = {b} →
+          ∀ (r : ↑BinaryReduction.I),
+            ∃ u, Information.floorPay p t S k ↑r ≤ Information.floorPay p t (S \ {a, b}) (k + 1) ↑u
+@LeafPeel.five_min_deg_ge_two : ∀ {n k : ℕ},
+  Odd n →
+    5 ≤ n →
+      ∀ (p : Die n → ↑BinaryReduction.I) (t : BinaryReduction.Table n) {S : Finset (Fin n)},
+        n = S.card + 2 * k →
+          S.card = 5 →
+            ∀ (a : ↑BinaryReduction.I) {w : ℝ},
+              IsGreatest (groupPairsValues ((n - 3) / 2)) w →
+                w < Information.floorPay p t S k ↑a →
+                  HallSparse.HallFree p S ∧
+                    (∀ i ∈ S, 2 ≤ (HallSparse.adjSet p S i).card) ∧ 5 ≤ (HallSparse.liveIn p S).card
+@LeafPeel.five_eq_five_is_c5 : ∀ {n : ℕ} (p : Die n → ↑BinaryReduction.I) {S : Finset (Fin n)},
+  S.card = 5 → (∀ i ∈ S, 2 ≤ (HallSparse.adjSet p S i).card) → (HallSparse.liveIn p S).card = 5 → LeafPeel.IsC5 p S
+@LeafPeel.seven_ge_seven_or_c5 : ∀ {p : Seven.Bias} {t : Seven.Tab} {w : ℝ},
+  IsGreatest (groupPairsValues 2) w →
+    w < min (BinaryReduction.headPoly p t) (BinaryReduction.tailPoly p t) →
+      7 ≤ (BinaryReduction.Rigidity.live p).card ∨
+        ∃ S, S.card = 5 ∧ LeafPeel.IsC5 p S ∧ ∃ u, w < Information.floorPay p t S 1 ↑u
+@CycleFive.c5_poly_1d_le : ∀ {s : ℝ}, s ∈ Set.Icc 0 1 → s ^ 5 * (1 - s) ^ 3 * (1 + 3 * s + s ^ 2) ≤ 17 / 1000
+CycleFive.c5_aaaaa_bound : ∀ (p : Fin 5 → ℝ),
+  (∀ (i : Fin 5), p i ∈ Set.Icc 0 1) → CycleFive.c5H_AAAAA p * CycleFive.c5T_AAAAA p ≤ 17 / 1000
+CycleFive.c5_bin_mul_le : ∀ (q : Die 5 → ↑BinaryReduction.I) (t : BinaryReduction.Table 5),
+  BinaryReduction.Admissible t →
+    BinaryReduction.Rigidity.live q ⊆ OMA.S_matching_pennies_pairwise_shared_dice.CycleFive.c5Edges✝ →
+      BinaryReduction.headPoly q t * BinaryReduction.tailPoly q t ≤ 17 / 1000
+@CycleFive.c5_col_mul_le : ∀ {n : ℕ} (p : Die n → ↑BinaryReduction.I) (t : BinaryReduction.Table n)
+  {S : Finset (Fin n)}, LeafPeel.IsC5 p S → SignedPair.col p t S true * SignedPair.col p t S false ≤ 17 / 1000
+CycleFive.sharp_const_mem : ∀ (m : ℕ), 2197 / 8000 * (1 / 2) ^ m ∈ groupPairsValues m
+@CycleFive.c5_floorPay_lt : ∀ {n k : ℕ},
+  Odd n →
+    5 ≤ n →
+      ∀ (p : Die n → ↑BinaryReduction.I) (t : BinaryReduction.Table n) {S : Finset (Fin n)},
+        n = S.card + 2 * k →
+          S.card = 5 →
+            LeafPeel.IsC5 p S →
+              ∀ (a : ↑BinaryReduction.I) {w : ℝ},
+                IsGreatest (groupPairsValues ((n - 3) / 2)) w → Information.floorPay p t S k ↑a < w
+@CycleFive.five_liveIn_ge_six : ∀ {n k : ℕ},
+  Odd n →
+    5 ≤ n →
+      ∀ (p : Die n → ↑BinaryReduction.I) (t : BinaryReduction.Table n) {S : Finset (Fin n)},
+        n = S.card + 2 * k →
+          S.card = 5 →
+            ∀ (a : ↑BinaryReduction.I) {w : ℝ},
+              IsGreatest (groupPairsValues ((n - 3) / 2)) w →
+                w < Information.floorPay p t S k ↑a →
+                  HallSparse.HallFree p S ∧
+                    (∀ i ∈ S, 2 ≤ (HallSparse.adjSet p S i).card) ∧ 6 ≤ (HallSparse.liveIn p S).card
+@CycleFive.seven_counter_edges_ge_seven : ∀ {p : Seven.Bias} {t : Seven.Tab} {w : ℝ},
+  Seven.Least p t (value 7) w →
+    ¬IsGreatest (groupPairsValues 2) (value 7) →
+      HallSparse.HallFree p Finset.univ ∧ 7 ≤ (BinaryReduction.Rigidity.live p).card
+@CycleFive.seven_five_pair_window_six : ∀ {p u : Seven.Bias} {t g : Seven.Tab} {w : ℝ} {d : Seven.Axis},
+  Seven.Least p t (value 7) w →
+    ¬IsGreatest (groupPairsValues 2) (value 7) →
+      ∀ (a : ↑BinaryReduction.I),
+        value 7 ≤ Information.floorPay u g (↑d)ᶜ 1 ↑a →
+          7 ≤ (BinaryReduction.Rigidity.live p).card ∧
+            (BinaryReduction.Rigidity.live p).card ≤ 11 ∧
+              6 ≤ (Seven.StrictPair.shared d u).card ∧
+                (Seven.StrictPair.shared d u).card ≤ 10 ∧
+                  (BinaryReduction.Rigidity.live p).card ≤ (Seven.StrictPair.shared d u).card + 1 ∧
+                    HallSparse.HallFree u (↑d)ᶜ ∧ ∀ i ∈ (↑d)ᶜ, 2 ≤ (HallSparse.adjSet u (↑d)ᶜ i).card
+'OMA.S_matching_pennies_pairwise_shared_dice.Seven.StrictPair.strict_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_matching_pennies_pairwise_shared_dice.Seven.StrictPair.dense_price' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_matching_pennies_pairwise_shared_dice.Seven.StrictPair.equality_graph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_matching_pennies_pairwise_shared_dice.Seven.StrictPair.equality_laws' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_matching_pennies_pairwise_shared_dice.Seven.StrictPair.equality_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_matching_pennies_pairwise_shared_dice.Seven.StrictPair.strict_size' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_matching_pennies_pairwise_shared_dice.Seven.StrictPair.strict_improved' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_matching_pennies_pairwise_shared_dice.Information.update_live' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_matching_pennies_pairwise_shared_dice.HallSparse.hall_floor_sq_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_matching_pennies_pairwise_shared_dice.HallSparse.hall_lt_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_matching_pennies_pairwise_shared_dice.HallSparse.odd_sparse_classify' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_matching_pennies_pairwise_shared_dice.TriMatch.tri_pareto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_matching_pennies_pairwise_shared_dice.TriMatch.col_tri_pareto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_matching_pennies_pairwise_shared_dice.TriMatch.tri_match_le_greatest' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_matching_pennies_pairwise_shared_dice.TriMatch.odd_liveIn_ge_of_gt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_matching_pennies_pairwise_shared_dice.TriMatch.witness_card_ge_five' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_matching_pennies_pairwise_shared_dice.TriMatch.odd_global_edges_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_matching_pennies_pairwise_shared_dice.TriMatch.seven_counter_edges_ge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_matching_pennies_pairwise_shared_dice.TriMatch.seven_strict_sparse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_matching_pennies_pairwise_shared_dice.TriMatch.seven_five_pair_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_matching_pennies_pairwise_shared_dice.LeafPeel.leaf_pair_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_matching_pennies_pairwise_shared_dice.LeafPeel.leaf_peel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_matching_pennies_pairwise_shared_dice.LeafPeel.five_min_deg_ge_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_matching_pennies_pairwise_shared_dice.LeafPeel.five_eq_five_is_c5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_matching_pennies_pairwise_shared_dice.LeafPeel.seven_ge_seven_or_c5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_matching_pennies_pairwise_shared_dice.CycleFive.c5_poly_1d_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_matching_pennies_pairwise_shared_dice.CycleFive.c5_aaaaa_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_matching_pennies_pairwise_shared_dice.CycleFive.c5_bin_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_matching_pennies_pairwise_shared_dice.CycleFive.c5_col_mul_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_matching_pennies_pairwise_shared_dice.CycleFive.sharp_const_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_matching_pennies_pairwise_shared_dice.CycleFive.c5_floorPay_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_matching_pennies_pairwise_shared_dice.CycleFive.five_liveIn_ge_six' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_matching_pennies_pairwise_shared_dice.CycleFive.seven_counter_edges_ge_seven' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_matching_pennies_pairwise_shared_dice.CycleFive.seven_five_pair_window_six' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+REPLAY_OK
