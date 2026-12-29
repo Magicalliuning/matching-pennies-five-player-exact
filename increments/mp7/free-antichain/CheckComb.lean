@@ -1,0 +1,14 @@
+import Comb
+open OMA.R_matching_pennies_pairwise_shared_dice_R1_H3_R1
+#print axioms OMA.R_matching_pennies_pairwise_shared_dice_R1.H3
+#print axioms OMA.R_matching_pennies_pairwise_shared_dice_R1_H3_R1.extend_row
+#print axioms OMA.R_matching_pennies_pairwise_shared_dice_R1_H3_R1.antichain
+#print axioms OMA.R_matching_pennies_pairwise_shared_dice_R1_H3_R1.discipline
+#print axioms OMA.R_matching_pennies_pairwise_shared_dice_R1_H3_R1.canonical
+#print axioms OMA.R_matching_pennies_pairwise_shared_dice_R1_H3_R1.balance_split
+#print axioms OMA.R_matching_pennies_pairwise_shared_dice_R1_H3_R1.H1
+#print axioms OMA.R_matching_pennies_pairwise_shared_dice_R1_H3_R1.H2
+#print axioms OMA.R_matching_pennies_pairwise_shared_dice_R1_H3_R1.main
+#check OMA.R_matching_pennies_pairwise_shared_dice_R1_H3_R1.main
+example : H1 → H2 → OMA.R_matching_pennies_pairwise_shared_dice_R1.H3 :=
+  OMA.R_matching_pennies_pairwise_shared_dice_R1_H3_R1.main
