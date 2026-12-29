@@ -1,0 +1,28 @@
+2026-12-29 UTC+08, author-side Lean 4.33.1 and Mathlib v4.33.1.
+Compiled 9 modules in a new directory in the listed order.
+24 axiom queries and explicit type checks.
+
+OMA.S_matching_pennies_pairwise_shared_dice.Information.kl_nonneg   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Information.chance_bound   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Information.normalize   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Information.log_cost   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Information.split   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Information.weak   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Information.tilt_support   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Information.dual_identity   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Information.select   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Information.interior   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Information.covered   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Information.decoder_valid   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Information.extract   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Information.realize   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Information.counter_iff   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Information.lower   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Information.upper   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Information.formula   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Information.odd_iff   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Information.sign_change   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Information.edge_step   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Information.pair_invariant   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Information.charge_bound   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Information.exact_charge   [propext, Classical.choice, Quot.sound]

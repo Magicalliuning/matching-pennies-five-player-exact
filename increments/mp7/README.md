@@ -2,6 +2,7 @@
 
 Research by Liuning Peng (@Magicalliuning) with OpenAI Codex assistance in analysis, proof development, drafting and verification. The original game is due to [Brice, Henzinger and Thejaswini](https://arxiv.org/abs/2601.18303). [Wang's counterexample](https://doi.org/10.5281/zenodo.25133650) concerns the earlier formula with fair pairs. Here both biases are optimized, as proposed by @cole-dav in the [refined question](https://lefttosolve.com/p/matching-pennies-pairwise-shared-dice).
 
+* [Finite entropy formula](information/) characterizes the original measurable value for every team size and identifies the exact cost of erasing a sign-decoding edge.
 * [Directed pairs and triples](odd-packing/) extends the graph classification to arbitrary finite odd sets.
 * [Signed pair deletion for all team sizes](signed-pairs/) gives a two-way reduction from the measurable game and shows why deletion tests must be recomputed.
 * [Unrestricted seven-player upper bound](seven/#the-half-bound-for-the-squared-normalized-product) gives (128 HT)² ≤ 1/2 and v₇ < 0.0743254447.
