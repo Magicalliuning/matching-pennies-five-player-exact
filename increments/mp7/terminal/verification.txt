@@ -1,0 +1,34 @@
+2026-12-29 UTC+08, author-side checks. Lean 4.33.1, Mathlib v4.33.1.
+Clean builds with autoImplicit and relaxedAutoImplicit disabled.
+
+Standalone: 12 queries.
+OMA.R_matching_pennies_pairwise_shared_dice_R3.Aux.benchmark_max [propext, Classical.choice, Quot.sound]
+OMA.R_matching_pennies_pairwise_shared_dice_R3.Aux.group_pairs_lower [propext, Classical.choice, Quot.sound]
+OMA.R_matching_pennies_pairwise_shared_dice_R3.BinaryReduction.pure_witness [propext, Classical.choice, Quot.sound]
+OMA.R_matching_pennies_pairwise_shared_dice_R3.BinaryReduction.monotone_iff [propext, Classical.choice, Quot.sound]
+OMA.R_matching_pennies_pairwise_shared_dice_R3.SignedPair.identity [propext, Classical.choice, Quot.sound]
+OMA.R_matching_pennies_pairwise_shared_dice_R3.SignedPair.passes_iff [propext, Classical.choice, Quot.sound]
+OMA.R_matching_pennies_pairwise_shared_dice_R3.SignedPair.product_step [propext, Classical.choice, Quot.sound]
+OMA.R_matching_pennies_pairwise_shared_dice_R3.SignedPair.equalize [propext, Classical.choice, Quot.sound]
+OMA.R_matching_pennies_pairwise_shared_dice_R3.SignedPair.peel [propext, Classical.choice, Quot.sound]
+OMA.R_matching_pennies_pairwise_shared_dice_R3.H1 [propext, Classical.choice, Quot.sound]
+OMA.R_matching_pennies_pairwise_shared_dice_R3.H2 [propext, Classical.choice, Quot.sound]
+OMA.R_matching_pennies_pairwise_shared_dice_R3.main [propext, Classical.choice, Quot.sound]
+
+Terminal: 16 queries.
+OMA.R_matching_pennies_pairwise_shared_dice_R1.DicePrivate.sufficient [propext, Classical.choice, Quot.sound]
+OMA.R_matching_pennies_pairwise_shared_dice_R1.DiceConnect.three [propext, Classical.choice, Quot.sound]
+OMA.R_matching_pennies_pairwise_shared_dice_R1.DiceGlobal.bundle_binary [propext, Classical.choice, Quot.sound]
+OMA.R_matching_pennies_pairwise_shared_dice_R1.DiceGlobal.relabel [propext, Classical.choice, Quot.sound]
+OMA.R_matching_pennies_pairwise_shared_dice_R1.DiceConnect.competitive [propext, Classical.choice, Quot.sound]
+OMA.R_matching_pennies_pairwise_shared_dice_R1.DiceStep.pair_mean [propext, Classical.choice, Quot.sound]
+OMA.R_matching_pennies_pairwise_shared_dice_R1.DiceStep.residual [propext, Classical.choice, Quot.sound]
+OMA.R_matching_pennies_pairwise_shared_dice_R1.DicePenalty.ranked [propext, Classical.choice, Quot.sound]
+OMA.R_matching_pennies_pairwise_shared_dice_R3.share [propext, Classical.choice, Quot.sound]
+OMA.R_matching_pennies_pairwise_shared_dice_R3.remove [propext, Classical.choice, Quot.sound]
+OMA.R_matching_pennies_pairwise_shared_dice_R3.outside [propext, Classical.choice, Quot.sound]
+OMA.R_matching_pennies_pairwise_shared_dice_R3.base [propext, Classical.choice, Quot.sound]
+OMA.R_matching_pennies_pairwise_shared_dice_R3.H1 [propext, Classical.choice, Quot.sound]
+OMA.R_matching_pennies_pairwise_shared_dice_R3.H2 [propext, Classical.choice, Quot.sound]
+OMA.R_matching_pennies_pairwise_shared_dice_R3.descend [propext, Classical.choice, Quot.sound]
+OMA.R_matching_pennies_pairwise_shared_dice_R3.main [propext, Classical.choice, Quot.sound]
