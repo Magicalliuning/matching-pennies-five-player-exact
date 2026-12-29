@@ -1,0 +1,43 @@
+2026-12-29 UTC+08. Author-side full rebuild, all 99 proof modules plus CheckTight.lean.
+Lean 4.33.1, clean directory, no project oleans imported from previous builds.
+
+'OMA.S_matching_pennies_pairwise_shared_dice.Seven.Overlap.poly_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_matching_pennies_pairwise_shared_dice.Seven.Overlap.low_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_matching_pennies_pairwise_shared_dice.Seven.Rising.intersect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_matching_pennies_pairwise_shared_dice.Seven.Rising.two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_matching_pennies_pairwise_shared_dice.Seven.Triangle.first_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_matching_pennies_pairwise_shared_dice.Seven.Rising.core_large' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_matching_pennies_pairwise_shared_dice.Seven.Triangle.active_wedge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_matching_pennies_pairwise_shared_dice.Seven.Triangle.active_fork' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_matching_pennies_pairwise_shared_dice.Seven.product_1439' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_matching_pennies_pairwise_shared_dice.Seven.measurable_1439' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_matching_pennies_pairwise_shared_dice.Seven.value_1439' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_matching_pennies_pairwise_shared_dice.Seven.interval1439' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.measurable_1439 (f : Profile 7)
+  (hf : ∀ (i : Fin 7), Measurable (f i)) : 128 * (probAllHeads f * probAllTails f) ≤ 1439 / 2000
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.interval1439 :
+  69549009835414900077725332562511 / 10 ^ 33 < value 7 ∧ value 7 < 74974 / 1000000
