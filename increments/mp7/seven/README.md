@@ -2,7 +2,7 @@
 
 For the seven-player specialization of the [refined question](https://lefttosolve.com/p/matching-pennies-pairwise-shared-dice), the exact value is still open. The results below include the full measurable game, with all 21 independent dice and conditionally independent private randomization. The upper bound does not use the external five-player certificates.
 
-See the [latest product bound](#unconditional-product-bound-of-5780) and [residual restrictions](#intervals-for-the-two-spoke-probabilities). The results below are cumulative.
+See the [latest product bound](#unconditional-product-bound-of-5780) and [residual restrictions](#exact-identification-of-passing-pairs). The results below are cumulative.
 
 ## Bounds
 
@@ -228,3 +228,13 @@ $$128v_7^2(1-xs)\le (57/20)xy J,\qquad J=v_7/B=1-xy-(2-x-y)xys.$$
 Using $s\le1$, [TipPair.bridge](src/TipInterval.lean) bounds $J/(1-xs)$ by $1-xy+x(1-y)^2/(1-x)$. Both orientations must obey the resulting constraint. [Clash.all_inputs](src/ClashStar.lean) also transfers individual pin bounds to every nonnegative response on a star by positive association. For $xy\le0.31$ the opposite trigger mass at either fixed internal state is at least $(v_7/5000)^4$ times the unconditioned response mean.
 
 [Residual.seven_pair_iff](src/TipNetwork.lean) retains both implications for the original measurable game. [CheckTipPair](src/CheckTipPair.lean) checks the types and axioms. The remaining network cases are open.
+
+## Exact identification of passing pairs
+
+For a seven-player minimum-support optimal monotone binary table, suppose any two nonadjacent vertices have at least three neighbours in their combined live neighbourhood. The latter condition, `Wire.WideCuts`, holds for a strict counterexample after minimum-support optimization. Then the [signed pair test](../signed-pairs/) passes **exactly** on isolated live edges. There is at most one such pair. See [StrictPair.signed_iff](src/StrictPass.lean) and [StrictPair.unique](src/StrictNetwork.lean).
+
+The key issue is that the tested pair need not already have a live common bit. [Sparse.dominate](src/SupportSort.lean) proves simultaneous domination on any prescribed edge cover for any team size. Sort only along those edges, retaining measurability, locality and independence of the ignored coordinates. The cover makes every row pure. Compress the active inputs and use compactness. [SupportBinary](src/SupportBinary.lean) handles constant bits on their actual support.
+
+If a tested endpoint $i$ has live degree at least two, delete all its incident live edges and add the test pair. Every former neighbour of $i$ has another live edge by minimality. The new set still covers everyone and is strictly smaller. Average the surviving five rows over the deleted players' incident signals. Each of these external bits is visible to at most one survivor, so both outside unanimity probabilities are preserved. [StrictPair.strict](src/SupportPair.lean) applies sparse domination to the resulting randomized profile with the two tested players sharing one bit. Passing would contradict minimality. The remaining degree-one cases and the converse for isolated edges follow from the projection and cut conditions.
+
+Consequently a strict counterexample with no isolated pair can be chosen terminal already on all seven players. This does not exclude such terminal networks. [Residual.seven_strict_iff](src/StrictNetwork.lean) adds the exact pair characterization to the original two-way reduction. The [replay script](replay.sh) also uses the three files in the sibling signed-pairs directory listed in [signed.SHA256SUMS](signed.SHA256SUMS). See [type and axiom checks](src/CheckStrict.lean).

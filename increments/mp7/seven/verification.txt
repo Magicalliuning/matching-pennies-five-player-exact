@@ -714,3 +714,19 @@ OMA.S_matching_pennies_pairwise_shared_dice.Seven.Residual.seven_pair_iff   [pro
 396 source files in seven/src, including checks. Author-side build in a new directory using the public replay script.
 664 axiom queries here plus one in r2h1/LowerAdapter.lean, restricted to propext, Classical.choice and Quot.sound.
 No Lean errors or warnings in the replay.
+
+Fresh extension build on the verified base, 20261229, UTC+08. Checked modules: SupportSort, SupportBinary, SupportPair, SignedPair, SignedRealize, SignedPeel, StrictPass, StrictNetwork, CheckStrict
+OMA.S_matching_pennies_pairwise_shared_dice.BinaryReduction.Sparse.sort_only   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.BinaryReduction.Sparse.approximate   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.BinaryReduction.Sparse.dominate   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.BinaryReduction.Sparse.binary   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.StrictPair.payoff   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.StrictPair.cover   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.StrictPair.strict   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.StrictPair.of_isolated   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.StrictPair.good_iff   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.StrictPair.signed_iff   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.StrictPair.unique   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.StrictPair.terminal   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Residual.strict_iff   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Residual.seven_strict_iff   [propext, Classical.choice, Quot.sound]

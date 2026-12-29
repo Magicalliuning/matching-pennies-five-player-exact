@@ -119,3 +119,14 @@ lean -j1 -M6144 -o TipPair.olean TipPair.lean
 lean -j1 -M6144 -o TipInterval.olean TipInterval.lean
 lean -j1 -M6144 -o TipNetwork.olean TipNetwork.lean
 lean -j1 -M6144 -o CheckTipPair.olean CheckTipPair.lean
+cp "$root/../signed-pairs/"{SignedPair,SignedRealize,SignedPeel}.lean .
+sha256sum --quiet -c "$root/signed.SHA256SUMS"
+lean -j1 -M6144 -o SupportSort.olean SupportSort.lean
+lean -j1 -M6144 -o SupportBinary.olean SupportBinary.lean
+lean -j1 -M6144 -o SupportPair.olean SupportPair.lean
+lean -j1 -M6144 -o SignedPair.olean SignedPair.lean
+lean -j1 -M6144 -o SignedRealize.olean SignedRealize.lean
+lean -j1 -M6144 -o SignedPeel.olean SignedPeel.lean
+lean -j1 -M6144 -o StrictPass.olean StrictPass.lean
+lean -j1 -M6144 -o StrictNetwork.olean StrictNetwork.lean
+lean -j1 -M6144 -o CheckStrict.olean CheckStrict.lean
