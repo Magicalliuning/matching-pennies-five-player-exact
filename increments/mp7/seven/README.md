@@ -135,3 +135,15 @@ $$K^2\le(161/200)D\quad\text{or}\quad K^4\le F^2 D.$$
 Indeed the failure of the first inequality forces both pairs to have $16E[X_G^2]E[Y_G^2]>161/200$ by the two-group inequality. The midpoint comparison, [endpoint certificate](src/QuarticCert.lean) and [chord bound](src/QuarticPair.lean) then give $256E[X_G^4]E[Y_G^4]\le1$ for each pair. The remaining estimate follows from [two Cauchy inequalities](src/QuarticBlock.lean) with the shared-input incidence structure.
 
 Suppose in addition that within the triple there are directions $i\to j\to k$ or $i\to j\leftarrow k$ on distinct players, where a direction means the bias times its complement times the probability of copying that signal exceeds $1/8$. The existing triple estimates give $F\le31/50$ and $D\le301/500$. Thus $K^2\le(161/200)(301/500)$, in particular $K<0.697$. This last bound is conditional on the partition and directions. [CheckQuartic](src/CheckQuartic.lean) checks the conclusions, including the binary strategy realized on the original uniform dice.
+
+## A bound when every player has an outgoing edge
+
+In an admissible monotone binary table, draw $i\to j$ when $i\ne j$ and the bias of their shared bit times its complement times the probability that player $i$ copies this bit exceeds $1/8$. If each of the seven vertices has an outgoing edge, [Packing.directed](src/PackThree.lean) proves
+
+$$ (128 HT)^2 \le (161/200)(301/500) = 0.48461. $$
+
+This gives $128HT<0.697$ under the stated hypothesis. It removes the partition hypothesis in the preceding result for this class of networks. Equivalently, above this squared threshold at least one player has all six impacts at most $1/8$. The conclusion about such a player is on the binary network. There is no outgoing-edge requirement in the separate [unconditional bound](../upper-715/).
+
+Here is the packing argument under the assumption of a strict violation. A triple with an internal directed path or two arrows into one vertex is called a core. Two disjoint cores violate the second-moment estimate. Four arrows entering one vertex violate the star bound. Three disjoint edges would leave one vertex whose arrow extends one of the edges into a core, so the fourth-moment estimate applies.
+
+There must be two disjoint edges. Otherwise take a directed path on three distinct vertices, which exists by parity. Every outside vertex has to point at its middle vertex to meet both edges. With two disjoint edges chosen, the three outside vertices must all point at one endpoint. An arrow between outside vertices gives a third edge, arrows to different edges give two disjoint cores, and arrows to different ends of one edge give three disjoint edges by rematching. The mate of that common target must also send an arrow. Pointing back gives four incoming arrows, pointing at the other pair gives two disjoint cores, and pointing outside gives a third disjoint edge after rematching. See [the first two edges](src/PackLead.lean), [the final case split](src/PackThree.lean) and [the checks on the original probabilities](src/CheckPacking.lean).

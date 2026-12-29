@@ -86,3 +86,6 @@ lean -j1 -M6144 -o QuarticPair.olean QuarticPair.lean
 lean -j1 -M6144 -o QuarticBlock.olean QuarticBlock.lean
 lean -j1 -M6144 -o QuarticSplit.olean QuarticSplit.lean
 lean -j1 -M6144 -o CheckQuartic.olean CheckQuartic.lean
+lean -j1 -M6144 -o PackLead.olean PackLead.lean
+lean -j1 -M6144 -o PackThree.olean PackThree.lean
+lean -j1 -M6144 -o CheckPacking.olean CheckPacking.lean

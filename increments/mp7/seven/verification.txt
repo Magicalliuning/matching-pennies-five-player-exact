@@ -610,3 +610,13 @@ OMA.S_matching_pennies_pairwise_shared_dice.Seven.Quartic.split_bound   [propext
 OMA.S_matching_pennies_pairwise_shared_dice.Seven.Quartic.alternative   [propext, Classical.choice, Quot.sound]
 OMA.S_matching_pennies_pairwise_shared_dice.Seven.Quartic.structured   [propext, Classical.choice, Quot.sound]
 OMA.S_matching_pennies_pairwise_shared_dice.Seven.Quartic.two_duos   [propext, Classical.choice, Quot.sound]
+
+Fresh extension build on the verified base, 20261229, UTC+08. Checked modules: PackLead, PackThree, CheckPacking
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Packing.incoming   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Packing.two_links   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Packing.meet   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Packing.finish   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Packing.no_three   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Packing.forced   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Packing.overload   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Packing.directed   [propext, Classical.choice, Quot.sound]
