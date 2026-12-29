@@ -74,3 +74,10 @@ lean -j1 -M6144 -o SupportCount.olean SupportCount.lean
 lean -j1 -M6144 -o ColourCover.olean ColourCover.lean
 lean -j1 -M6144 -o ColourCount.olean ColourCount.lean
 lean -j1 -M6144 -o CheckColour.olean CheckColour.lean
+lean -j1 -M6144 -o MajorityCert.olean MajorityCert.lean
+lean -j1 -M6144 -o MajorityGate.olean MajorityGate.lean
+lean -j1 -M6144 -o MajorityCylinder.olean MajorityCylinder.lean
+lean -j1 -M6144 -o MajorityPrice.olean MajorityPrice.lean
+lean -j1 -M6144 -o MajorityResult.olean MajorityResult.lean
+lean -j1 -M6144 -o MajorityCount.olean MajorityCount.lean
+lean -j1 -M6144 -o CheckMajority.olean CheckMajority.lean
