@@ -709,3 +709,8 @@ OMA.S_matching_pennies_pairwise_shared_dice.Seven.TipPair.star_pay   [propext, C
 OMA.S_matching_pennies_pairwise_shared_dice.Seven.TipPair.bounds   [propext, Classical.choice, Quot.sound]
 OMA.S_matching_pennies_pairwise_shared_dice.Seven.Residual.pair_iff   [propext, Classical.choice, Quot.sound]
 OMA.S_matching_pennies_pairwise_shared_dice.Seven.Residual.seven_pair_iff   [propext, Classical.choice, Quot.sound]
+
+2026-12-29 UTC+08, full replay of published commit 0baf1257bb3ba0b5b3f2d4b800f2a8fd911c2422.
+396 source files in seven/src, including checks. Author-side build in a new directory using the public replay script.
+664 axiom queries here plus one in r2h1/LowerAdapter.lean, restricted to propext, Classical.choice and Quot.sound.
+No Lean errors or warnings in the replay.

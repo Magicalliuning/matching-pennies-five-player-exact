@@ -2,6 +2,7 @@
 
 Research by Liuning Peng (@Magicalliuning) with OpenAI Codex assistance in analysis, proof development, drafting and verification. The original game is due to [Brice, Henzinger and Thejaswini](https://arxiv.org/abs/2601.18303). [Wang's counterexample](https://doi.org/10.5281/zenodo.25133650) concerns the earlier formula with fair pairs. Here both biases are optimized, as proposed by @cole-dav in the [refined question](https://lefttosolve.com/p/matching-pennies-pairwise-shared-dice).
 
+* [Signed pair deletion for all team sizes](signed-pairs/) gives a two-way reduction from the measurable game and shows why deletion tests must be recomputed.
 * [Unrestricted seven-player upper bound](seven/#unconditional-product-bound-of-5780) gives 128 HT ≤ 57/80 and v₇ < 0.074609.
 * [Earlier seven-player upper bound](upper-715/) gives 128 HT ≤ 143/200 and v₇ < 0.0747392.
 * [Previous seven-player upper bound](upper-1439/) proves 128 HT ≤ 1439/2000 and v₇ < 0.074974 for the full measurable game.
