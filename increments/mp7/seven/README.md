@@ -2,7 +2,7 @@
 
 For the seven-player specialization of the [refined question](https://lefttosolve.com/p/matching-pennies-pairwise-shared-dice), the exact value is still open. The results below include the full measurable game, with all 21 independent dice and conditionally independent private randomization. The upper bound does not use the external five-player certificates.
 
-Start with the [explicit residual witness](#an-explicit-residual-witness) for the current reduction. The results below are cumulative.
+See the [latest product bound](#unconditional-product-bound-of-5780) and [residual restrictions](#external-edges-when-the-spoke-product-is-small). The results below are cumulative.
 
 ## Bounds
 
@@ -202,3 +202,13 @@ Here is the numerical margin. Use the equivalent table from [Switching](src/Swit
 $$v^2\le (31/400) a d J+(1-d) N_e v.$$
 
 The [scalar bound](src/ClashScalar.lean) gives $adJ\le 39/625$ when $a\le31/100$. The verified construction then forces $N_e>v/5000$. [Residual.seven_pin_iff](src/ClashNetwork.lean) incorporates this restriction in both orientations. A small spoke product with positive low-state triggers remains possible under this test. [Type and axiom checks](src/CheckClash.lean).
+
+## Unconditional product bound of 57/80
+
+[Seven.measurable_57 and Seven.interval57](src/ShiftBound.lean) improve the previous bound for the full game, including the original independent private randomization and all 21 shared inputs.
+
+$$128 HT\le 57/80,\qquad 0.069549009835414900077725332562511 < v_7 < 0.074609.$$
+
+For a vertex with all impacts at most $1/8$, use the cylinder comparison with threshold $3249/25600=(57/80)^2/4$. For the two ratios $L,D$ let $A=(1/8)/(LD)$. In the nontrivial regime $1/8<A\le1$. When the unfavourable input probability $q\le1/4$, the changed probability is at most $4q^2 A$. The inequality $(1-4q)(8A-1)\ge0$ gives the amplification coefficient $8/7$, which works on the larger input probabilities as well. See [ShiftRows](src/ShiftRows.lean), [ShiftScalar](src/ShiftScalar.lean) and [ShiftPoly](src/ShiftPoly.lean).
+
+If every vertex has a larger impact, [Packing.directed](src/PackThree.lean) gives a stronger bound. The three-pair pricing estimate is no longer needed for this argument. Binary domination carries the result to all measurable profiles. See [the 13 axiom queries and explicit types](src/CheckShift.lean). The new modules were rebuilt in a fresh directory on the verified base. The exact value is still open.

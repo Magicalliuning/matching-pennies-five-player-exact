@@ -109,3 +109,8 @@ lean -j1 -M6144 -o ClashPayment.olean ClashPayment.lean
 lean -j1 -M6144 -o ClashPin.olean ClashPin.lean
 lean -j1 -M6144 -o ClashNetwork.olean ClashNetwork.lean
 lean -j1 -M6144 -o CheckClash.olean CheckClash.lean
+lean -j1 -M6144 -o ShiftPoly.olean ShiftPoly.lean
+lean -j1 -M6144 -o ShiftScalar.olean ShiftScalar.lean
+lean -j1 -M6144 -o ShiftRows.olean ShiftRows.lean
+lean -j1 -M6144 -o ShiftBound.olean ShiftBound.lean
+lean -j1 -M6144 -o CheckShift.olean CheckShift.lean

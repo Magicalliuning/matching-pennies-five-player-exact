@@ -2,7 +2,8 @@
 
 Research by Liuning Peng (@Magicalliuning) with OpenAI Codex assistance in analysis, proof development, drafting and verification. The original game is due to [Brice, Henzinger and Thejaswini](https://arxiv.org/abs/2601.18303). [Wang's counterexample](https://doi.org/10.5281/zenodo.25133650) concerns the earlier formula with fair pairs. Here both biases are optimized, as proposed by @cole-dav in the [refined question](https://lefttosolve.com/p/matching-pennies-pairwise-shared-dice).
 
-* [Unrestricted seven-player upper bound](upper-715/) gives 128 HT ≤ 143/200 and v₇ < 0.0747392.
+* [Unrestricted seven-player upper bound](seven/#unconditional-product-bound-of-5780) gives 128 HT ≤ 57/80 and v₇ < 0.074609.
+* [Earlier seven-player upper bound](upper-715/) gives 128 HT ≤ 143/200 and v₇ < 0.0747392.
 * [Previous seven-player upper bound](upper-1439/) proves 128 HT ≤ 1439/2000 and v₇ < 0.074974 for the full measurable game.
 * [Three biased inputs](middle-third/) proves a normalized product bound of 0.615 for a majority vertex in the middle third, for arbitrary team size.
 * [The all-free branch for arbitrary odd sizes](free-antichain/) reduces the pair-removal step R1.H3 to two claims about antichains.
