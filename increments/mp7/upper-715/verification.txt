@@ -1,0 +1,63 @@
+2026-12-29 UTC+08. Author-side clean build of 104 modules plus CheckTight.lean.
+Lean 4.33.1, Mathlib v4.33.1. No project oleans imported from previous builds.
+Original game declarations matched upstream blob 8bd5eb84be92ba21c6ce176862dd3f70d96d6717.
+20 axiom queries, with two additional checks against explicit theorem types.
+
+'OMA.S_matching_pennies_pairwise_shared_dice.Seven.Overlap.poly_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_matching_pennies_pairwise_shared_dice.Seven.Overlap.low_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_matching_pennies_pairwise_shared_dice.Seven.Rising.intersect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_matching_pennies_pairwise_shared_dice.Seven.Rising.two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_matching_pennies_pairwise_shared_dice.Seven.Triangle.first_cap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_matching_pennies_pairwise_shared_dice.Seven.Overlap.Sep.leg_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_matching_pennies_pairwise_shared_dice.Seven.Overlap.Sep.left_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_matching_pennies_pairwise_shared_dice.Seven.Overlap.small_leg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_matching_pennies_pairwise_shared_dice.Seven.Overlap.leg_lift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_matching_pennies_pairwise_shared_dice.Seven.Wide.price_valid' depends on axioms: [propext]
+'OMA.S_matching_pennies_pairwise_shared_dice.Seven.Quartic.verified' depends on axioms: [propext]
+'OMA.S_matching_pennies_pairwise_shared_dice.Seven.Quartic.control' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_matching_pennies_pairwise_shared_dice.Seven.Quartic.structured' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_matching_pennies_pairwise_shared_dice.Seven.Quartic.two_duos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_matching_pennies_pairwise_shared_dice.Seven.Triangle.active_wedge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_matching_pennies_pairwise_shared_dice.Seven.Triangle.active_fork' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_matching_pennies_pairwise_shared_dice.Seven.product_715' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_matching_pennies_pairwise_shared_dice.Seven.measurable_715' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_matching_pennies_pairwise_shared_dice.Seven.value_715' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_matching_pennies_pairwise_shared_dice.Seven.interval715' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.measurable_715 (f : Profile 7)
+  (hf : ∀ (i : Fin 7), Measurable (f i)) : 128 * (probAllHeads f * probAllTails f) ≤ 143 / 200
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.interval715 :
+  69549009835414900077725332562511 / 10 ^ 33 < value 7 ∧ value 7 < 747392 / 10000000
