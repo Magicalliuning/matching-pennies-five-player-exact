@@ -166,3 +166,15 @@ $$ ((B-v)A+v(B+C))^3\le 27v^2 C A B^2. $$
 [WingOptimize](src/WingOptimize.lean) eliminates $s,z$ at the boundary $s^2 z=v/A$. For $AC\le vB$ the best opposite column occurs at $s=1$. In the other case the maximizing choice has $s^3=vB/(AC)$ and $z=sC/B$. If the opposite column strictly exceeds the target there, increasing $z$ slightly improves both columns.
 
 [Pool.improve](src/WingNetwork.lean) shows that a failed test at any positive target implies a strictly better original measurable profile. [Residual.seven_wing_iff](src/WingNetwork.lean) strengthens the counterexample reduction by requiring all four-player subsets in both orientations to pass at the witness's own finite head probability. Every measurable counterexample gives a minimum-support optimal witness satisfying these checks. A witness returns to the original game by thresholding its dice. Passing the tests alone does not establish global optimality. The existence of a residual counterexample remains open. See [type and axiom checks](src/CheckWing.lean).
+
+## Seven tie probabilities suffice at each cutoff
+
+[Pool.finite_all](src/TieNetwork.lean) removes the last continuous gate parameter in the preceding comparison. For fixed columns and target, each cutoff requires at most **seven** candidate values of the common tie probability. The resulting test is equivalent to the inequalities for every randomized gate and every pair of biases in the pooled triangle.
+
+Both $A$ and $C$ are affine functions of the tie probability $d$. For $B>v>0$, put
+
+$$Q=(A-v)(B-C)-vA,\qquad R=((B-v)A+v(B+C))^3-27v^2 C A B^2.$$
+
+Check the preceding prices at $0,1$, at roots of $AC=vB$, and at zeros of the derivatives of $Q$ and $R$, retaining candidates in the unit interval. The respective size bounds are $2+2+1+2$. [TieRoots](src/TieRoots.lean) and [TieCost](src/TieCost.lean) give explicit lists using square roots, with harmless extra candidates allowed. At the switch, $Q\le 0$ implies $R\le 0$. A positive maximum on either closed piece occurs at an endpoint, a switch, or a stationary point. A constant $A$ needs only $d=0$, since $C$ cannot decrease. The degenerate constant derivative of $Q$ cannot yield a missed positive maximum. [TieCheck](src/TieCheck.lean) proves the equivalence including these cases.
+
+[Residual.seven_cut_iff](src/TieNetwork.lean) uses these finite lists on the witness's four-player columns. The underlying network still has unknown real biases. This result removes the continuum of pooled deviations for each fixed network. [CheckTies](src/CheckTies.lean) includes the seven-player statement and the return to measurable profiles after a failed comparison.

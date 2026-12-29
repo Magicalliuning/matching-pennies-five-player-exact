@@ -94,3 +94,8 @@ lean -j1 -M6144 -o GateThreshold.olean GateThreshold.lean
 lean -j1 -M6144 -o WingPrices.olean WingPrices.lean
 lean -j1 -M6144 -o WingNetwork.olean WingNetwork.lean
 lean -j1 -M6144 -o CheckWing.olean CheckWing.lean
+lean -j1 -M6144 -o TieRoots.olean TieRoots.lean
+lean -j1 -M6144 -o TieCost.olean TieCost.lean
+lean -j1 -M6144 -o TieCheck.olean TieCheck.lean
+lean -j1 -M6144 -o TieNetwork.olean TieNetwork.lean
+lean -j1 -M6144 -o CheckTies.olean CheckTies.lean
