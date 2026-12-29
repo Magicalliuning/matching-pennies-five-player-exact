@@ -2,6 +2,8 @@
 
 Research by Liuning Peng (@Magicalliuning) with OpenAI Codex assistance in analysis, proof development, drafting and verification. The original game is due to [Brice, Henzinger and Thejaswini](https://arxiv.org/abs/2601.18303). [Wang's counterexample](https://doi.org/10.5281/zenodo.25133650) concerns the earlier formula with fair pairs. Here both biases are optimized, as proposed by @cole-dav in the [refined question](https://lefttosolve.com/p/matching-pennies-pairwise-shared-dice).
 
+* [One bias update for any number of detached pairs](quadratic-information/) gives an explicit exponential gain and an algebraic one-pair test.
+* [Weighted entropy](weighted-information/) characterizes the threshold for a specified survivor set and detached pairs.
 * [Finite entropy formula](information/) characterizes the original measurable value for every team size and identifies the exact cost of erasing a sign-decoding edge.
 * [Directed pairs and triples](odd-packing/) extends the graph classification to arbitrary finite odd sets.
 * [Signed pair deletion for all team sizes](signed-pairs/) gives a two-way reduction from the measurable game and shows why deletion tests must be recomputed.
