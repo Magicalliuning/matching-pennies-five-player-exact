@@ -664,3 +664,16 @@ OMA.S_matching_pennies_pairwise_shared_dice.Seven.ArmVariance.extreme   [propext
 OMA.S_matching_pennies_pairwise_shared_dice.Seven.Residual.arms   [propext, Classical.choice, Quot.sound]
 OMA.S_matching_pennies_pairwise_shared_dice.Seven.Residual.arm_iff   [propext, Classical.choice, Quot.sound]
 OMA.S_matching_pennies_pairwise_shared_dice.Seven.Residual.seven_arm_iff   [propext, Classical.choice, Quot.sound]
+
+Fresh extension build on the verified base, 20261229, UTC+08. Checked modules: ClashScalar, ClashPayment, ClashPin, ClashNetwork, CheckClash
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Clash.cap   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Clash.triple   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Clash.pin_cost   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Clash.large   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Clash.retain   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Clash.pin_floor   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Clash.product   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Clash.low_trigger   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Clash.guards   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Residual.pin_iff   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Residual.seven_pin_iff   [propext, Classical.choice, Quot.sound]

@@ -104,3 +104,8 @@ lean -j1 -M6144 -o ArmAverage.olean ArmAverage.lean
 lean -j1 -M6144 -o ArmLoss.olean ArmLoss.lean
 lean -j1 -M6144 -o ArmNetwork.olean ArmNetwork.lean
 lean -j1 -M6144 -o CheckArm.olean CheckArm.lean
+lean -j1 -M6144 -o ClashScalar.olean ClashScalar.lean
+lean -j1 -M6144 -o ClashPayment.olean ClashPayment.lean
+lean -j1 -M6144 -o ClashPin.olean ClashPin.lean
+lean -j1 -M6144 -o ClashNetwork.olean ClashNetwork.lean
+lean -j1 -M6144 -o CheckClash.olean CheckClash.lean

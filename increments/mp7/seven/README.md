@@ -192,3 +192,13 @@ $$[\max(0,(2Tf-D)\bar W-2B\overline{UW})]^2\le \bar W\,\overline{W(D^2+4DU(B-U))
 $$v_0((B-H)\bar W+(H-\bar U)L)\le (1-y)^2 B\bar W.$$
 
 In particular $y\ge 49/50$ forces $H/B>0.994$ and $L<\bar W/5$. The second conclusion uses the earlier $\bar U/B<0.97$ bound. These are restrictions on a minimum-support optimal binary representative. They do not rule out the whole interval $y\ge 49/50$. See [type and axiom checks](src/CheckArm.lean).
+
+## External edges when the spoke product is small
+
+Let the two spokes at a degree-two vertex be forced to colour $b$, with probabilities $x,y$, and let the edge between the neighbours be free. Write $a=xy$ and $v=v_7$. In a minimum-support optimal binary profile, [Clash.pin_floor](src/ClashPin.lean) proves that if $a\le 31/100$, pinning any live edge from either neighbour to an outside player to colour $b$ leaves probability **strictly above** $v/5000$ of unanimity in the opposite colour. In particular, none of these edges can be forced to the opposite colour. Both low-state conditional trigger probabilities are positive by the earlier [zero-trigger lemma](src/OppositeWitness.lean).
+
+Here is the numerical margin. Use the equivalent table from [Switching](src/Switching.lean) and its multiplier $d$ for colour $b$. Write $B$ for opposite unanimity among the four outside players, and $J=v/B$. The two-spoke balance equations give $J=(1-d)(1-as)$ where $s>31/100$. For an external edge $e$, put $N_e=\Pr(\text{opposite unanimity}\mid e=b)$. Dropping its endpoints leaves the degree-two vertex and, after using its two required inputs, a triple whose two unanimity probabilities have product at most $31/400$. [Clash.pin_cost](src/ClashPayment.lean) gives
+
+$$v^2\le (31/400) a d J+(1-d) N_e v.$$
+
+The [scalar bound](src/ClashScalar.lean) gives $adJ\le 39/625$ when $a\le31/100$. The verified construction then forces $N_e>v/5000$. [Residual.seven_pin_iff](src/ClashNetwork.lean) incorporates this restriction in both orientations. A small spoke product with positive low-state triggers remains possible under this test. [Type and axiom checks](src/CheckClash.lean).
