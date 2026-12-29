@@ -89,3 +89,8 @@ lean -j1 -M6144 -o CheckQuartic.olean CheckQuartic.lean
 lean -j1 -M6144 -o PackLead.olean PackLead.lean
 lean -j1 -M6144 -o PackThree.olean PackThree.lean
 lean -j1 -M6144 -o CheckPacking.olean CheckPacking.lean
+lean -j1 -M6144 -o WingOptimize.olean WingOptimize.lean
+lean -j1 -M6144 -o GateThreshold.olean GateThreshold.lean
+lean -j1 -M6144 -o WingPrices.olean WingPrices.lean
+lean -j1 -M6144 -o WingNetwork.olean WingNetwork.lean
+lean -j1 -M6144 -o CheckWing.olean CheckWing.lean

@@ -147,3 +147,22 @@ This gives $128HT<0.697$ under the stated hypothesis. It removes the partition h
 Here is the packing argument under the assumption of a strict violation. A triple with an internal directed path or two arrows into one vertex is called a core. Two disjoint cores violate the second-moment estimate. Four arrows entering one vertex violate the star bound. Three disjoint edges would leave one vertex whose arrow extends one of the edges into a core, so the fourth-moment estimate applies.
 
 There must be two disjoint edges. Otherwise take a directed path on three distinct vertices, which exists by parity. Every outside vertex has to point at its middle vertex to meet both edges. With two disjoint edges chosen, the three outside vertices must all point at one endpoint. An arrow between outside vertices gives a third edge, arrows to different edges give two disjoint cores, and arrows to different ends of one edge give three disjoint edges by rematching. The mate of that common target must also send an arrow. Pointing back gives four incoming arrows, pointing at the other pair gives two disjoint cores, and pointing outside gives a third disjoint edge after rematching. See [the first two edges](src/PackLead.lean), [the final case split](src/PackThree.lean) and [the checks on the original probabilities](src/CheckPacking.lean).
+
+## Optimizing a pooled triangle
+
+[Pool.ladder_iff](src/WingPrices.lean) gives an exact test for the following family of deviations. Retain four players and average their two unanimity indicators over their internal dice, obtaining columns $F,G$ on the remaining signals. Route the external inputs of the other three players to one of them, the centre. Give its two spokes equal bias $s$ and the base bias $z$. The two other players use AND on the two signals they see in the triangle. The centre also requires a gate $f$ with values in the unit interval. The routing and binary compression are proved in [PoolMerge](src/PoolMerge.lean) and [Redistribute](src/Redistribute.lean).
+
+Write $A=E[fF]$, $B=E[G]$, $C=E[fG]$. The success probabilities are
+
+$$ s^2 z A,\qquad (1-z(2s-s^2))B-s^2(1-z)C. $$
+
+For a target $v>0$, a strict improvement on both columns is impossible precisely when the following checks all hold.
+
+1. Sort the rolls where $F>0$ by ascending $G/F$. The gate is one below the cutoff, zero above, and a common $d\in[0,1]$ at equality. Set it to zero where $F=0$. Check each ratio occurring in the table and every tie probability. This is the classical randomized Neyman–Pearson argument. [GateThreshold](src/GateThreshold.lean) proves it directly, preserving $A$ and weakly decreasing $C$.
+2. Skip $A\le v$ or $B\le v$. For $AC\le vB$ require $(A-v)(B-C)\le vA$. Otherwise require
+
+$$ ((B-v)A+v(B+C))^3\le 27v^2 C A B^2. $$
+
+[WingOptimize](src/WingOptimize.lean) eliminates $s,z$ at the boundary $s^2 z=v/A$. For $AC\le vB$ the best opposite column occurs at $s=1$. In the other case the maximizing choice has $s^3=vB/(AC)$ and $z=sC/B$. If the opposite column strictly exceeds the target there, increasing $z$ slightly improves both columns.
+
+[Pool.improve](src/WingNetwork.lean) shows that a failed test at any positive target implies a strictly better original measurable profile. [Residual.seven_wing_iff](src/WingNetwork.lean) strengthens the counterexample reduction by requiring all four-player subsets in both orientations to pass at the witness's own finite head probability. Every measurable counterexample gives a minimum-support optimal witness satisfying these checks. A witness returns to the original game by thresholding its dice. Passing the tests alone does not establish global optimality. The existence of a residual counterexample remains open. See [type and axiom checks](src/CheckWing.lean).
