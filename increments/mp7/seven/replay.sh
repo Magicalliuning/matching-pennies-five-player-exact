@@ -99,3 +99,8 @@ lean -j1 -M6144 -o TieCost.olean TieCost.lean
 lean -j1 -M6144 -o TieCheck.olean TieCheck.lean
 lean -j1 -M6144 -o TieNetwork.olean TieNetwork.lean
 lean -j1 -M6144 -o CheckTies.olean CheckTies.lean
+lean -j1 -M6144 -o ArmVariance.olean ArmVariance.lean
+lean -j1 -M6144 -o ArmAverage.olean ArmAverage.lean
+lean -j1 -M6144 -o ArmLoss.olean ArmLoss.lean
+lean -j1 -M6144 -o ArmNetwork.olean ArmNetwork.lean
+lean -j1 -M6144 -o CheckArm.olean CheckArm.lean

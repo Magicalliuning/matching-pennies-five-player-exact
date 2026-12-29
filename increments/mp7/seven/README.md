@@ -178,3 +178,17 @@ $$Q=(A-v)(B-C)-vA,\qquad R=((B-v)A+v(B+C))^3-27v^2 C A B^2.$$
 Check the preceding prices at $0,1$, at roots of $AC=vB$, and at zeros of the derivatives of $Q$ and $R$, retaining candidates in the unit interval. The respective size bounds are $2+2+1+2$. [TieRoots](src/TieRoots.lean) and [TieCost](src/TieCost.lean) give explicit lists using square roots, with harmless extra candidates allowed. At the switch, $Q\le 0$ implies $R\le 0$. A positive maximum on either closed piece occurs at an endpoint, a switch, or a stationary point. A constant $A$ needs only $d=0$, since $C$ cannot decrease. The degenerate constant derivative of $Q$ cannot yield a missed positive maximum. [TieCheck](src/TieCheck.lean) proves the equivalence including these cases.
 
 [Residual.seven_cut_iff](src/TieNetwork.lean) uses these finite lists on the witness's four-player columns. The underlying network still has unknown real biases. This result removes the continuum of pooled deviations for each fixed network. [CheckTies](src/CheckTies.lean) includes the seven-player statement and the return to measurable profiles after a failed comparison.
+
+## Two-state constraints at a degree-two vertex
+
+[Residual.seven_arm_iff](src/ArmNetwork.lean) retains the finite pooled comparisons and adds two restrictions. A degree-two vertex has two spokes forced to colour $b$, with respective probabilities $x,y$. The neighbours' shared bit is free. Let $V^-$ be the event of unanimity in the opposite colour among the four outside players, $B=\Pr(V^-)$, and $T$ the fourth power of their mean opposite-colour marginal. At each fixed state $c$ of the free bit, write $F_c,G_c$ for the neighbours' Boolean responses when both spokes take colour $b$. Use the unnormalized masses $U_c=E[F_c1_{V^-}]$, $W_c=E[G_c1_{V^-}]$. Bars mean averaging over the free bit. The conditions apply in both player orders.
+
+* [ArmVariance.variance](src/ArmVariance.lean) proves $(U_c-m_c B)^2\le (T-B^2)m_c(1-m_c)$ for $m_c=E F_c$. It applies to any Boolean gate on external inputs. The proof uses two distinct weights on its two level sets. Put $D=T-B^2$ and $f=1-(1-y)^2/(1-xy)$. A joint-gate comparison gives $f\bar W\le\overline{mW}$. Completing the square and applying weighted Cauchy yields the following [two-state estimate](src/ArmAverage.lean).
+
+$$[\max(0,(2Tf-D)\bar W-2B\overline{UW})]^2\le \bar W\,\overline{W(D^2+4DU(B-U))}.$$
+
+* [ArmVariance.loss](src/ArmLoss.lean) gives a separate restriction. Let $H=U_b$, $L=W_{!b}$ and $v_0$ be the rational lower bound in [Threshold](src/Threshold.lean). Then
+
+$$v_0((B-H)\bar W+(H-\bar U)L)\le (1-y)^2 B\bar W.$$
+
+In particular $y\ge 49/50$ forces $H/B>0.994$ and $L<\bar W/5$. The second conclusion uses the earlier $\bar U/B<0.97$ bound. These are restrictions on a minimum-support optimal binary representative. They do not rule out the whole interval $y\ge 49/50$. See [type and axiom checks](src/CheckArm.lean).
