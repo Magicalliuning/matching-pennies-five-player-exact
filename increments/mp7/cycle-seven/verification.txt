@@ -1,0 +1,20 @@
+20261230 UTC+08. Author-side Lean 4.33.1, Mathlib v4.33.1.
+Clean extension build on compiled dependencies.
+Rebuilt EightEmbedding, EightCycle, EightSeven, OddKernel, OddCount, CheckThreshold.
+The complete source manifest and standalone replay include the dependencies.
+14 axiom checks.
+
+OMA.S_matching_pennies_pairwise_shared_dice.SevenEdge5.five_liveIn_ge_eight   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.EightEdgeK3.mul_le_4832_lt   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.SixEdge.c7_aaaaa_bound   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.EightEdge7.avg_eq_sum_over_edges   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.EightEdge7.embed7_to_n   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.EightEdge7.c7_all_odd_le   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.EightEdge7.seven_liveIn_ge_eight   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.OddKernel.prune_card   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.OddKernel.prune   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.OddKernel.five_or_large   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.OddKernel.dense_edges   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.OddKernel.nine_excess   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.OddKernel.equality_set   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.OddKernel.global_edges   [propext, Classical.choice, Quot.sound]
