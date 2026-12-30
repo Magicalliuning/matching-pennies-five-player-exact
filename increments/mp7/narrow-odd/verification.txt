@@ -1,0 +1,16 @@
+20261230 UTC+08. Author-side Lean 4.33.1, Mathlib v4.33.1.
+Clean extension build on compiled dependencies.
+Rebuilt TipDensity, TipReduce, TipLimit, CheckTipLimit.
+The complete source manifest and standalone replay include the dependencies.
+10 axiom checks.
+
+OMA.S_matching_pennies_pairwise_shared_dice.OddKernel.no_triangle_component   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.OddKernel.lower_if_not_high   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.OddKernel.density   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.OddKernel.loss   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.OddKernel.lower_if_bent   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.OddKernel.streamline   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.OddKernel.sole_equality   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.OddKernel.narrow_iff   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.OddKernel.narrow_fixed   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.OddKernel.narrow_all   [propext, Classical.choice, Quot.sound]
