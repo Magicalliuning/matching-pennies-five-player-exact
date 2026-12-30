@@ -1,0 +1,18 @@
+20261230 UTC+08. Author-side Lean 4.33.1, Mathlib v4.33.1 (release 819816b2e0a3bf405af45ae5c7af2491d8f5bee6).
+Clean empty-directory extension rebuild on compiled upstream dependencies (`/nas/CodexData/agy-math/topic-04/verify-twelve-core`, zero `.olean` files present before build, every module compiled with single-thread `lean -j1 -M7140 -s32768 -DwarningAsError=true`):
+- Comment-stripped forbidden-token audit across all 42 `.lean` source files: CLEAN (0 matches for `sorry`, `admit`, `axiom`, `native_decide`, `implemented_by`, `extern`).
+- Rebuilt all 42 modules from scratch in 1570s wall time (26m10s across 2 balanced single-thread queues), zero errors, zero warnings, peak single-process RSS 5.10 GB (`ElevenSWAR01`, 5,098,172 KB):
+  - Layer 1 (classification & engines): `ElevenGraphData` (0.55s, 0.48 GB), `ElevenGraph` (32.28s, 3.65 GB), `ElevenSWAR` (23.57s, 3.65 GB), `ElevenMask` (11.16s, 3.45 GB).
+  - Layer 2a (book & 12 analytic SWAR Bernstein+SOS exceptions): `ElevenFreeBook` (25.96s, 3.96 GB), `ElevenSWAR00` (9.04s, 4.95 GB), `ElevenSWAR01` (9.87s, 5.10 GB), `ElevenSWAR02` (49.64s, 3.95 GB), `ElevenSWAR03` (49.69s, 4.23 GB), `ElevenSWAR04` (6.81s, 4.31 GB), `ElevenSWAR05` (52.49s, 4.67 GB), `ElevenSWAR06` (44.04s, 4.31 GB), `ElevenSWAR07` (25.80s, 4.96 GB), `ElevenSWAR08` (19.90s, 4.76 GB), `ElevenSWAR09` (20.33s, 4.82 GB), `ElevenSWAR10` (16.86s, 4.68 GB), `ElevenSWAR11` (17.30s, 4.79 GB).
+  - Layer 2b + 3 (bridge & all 22 graph certificates covering 67,493 canonical tables and 22 x 3^11 codes): `ElevenFreeBridge` (14.59s, 3.55 GB), `ElevenCertsG00` (300.09s, 4.41 GB), `ElevenCertsG01` (366.77s, 4.31 GB), `ElevenCertsG02` (350.03s, 4.52 GB), `ElevenCertsG03` (295.22s, 4.75 GB), `ElevenCertsG04` (125.30s, 3.96 GB), `ElevenCertsG05` (111.22s, 3.84 GB), `ElevenCertsG06` (106.45s, 3.87 GB), `ElevenCertsG07` (18.68s, 3.56 GB), `ElevenCertsG08` (35.19s, 3.75 GB), `ElevenCertsG09` (79.35s, 3.85 GB), `ElevenCertsG10` (74.62s, 4.04 GB), `ElevenCertsG11` (75.15s, 3.89 GB), `ElevenCertsG12` (192.26s, 4.24 GB), `ElevenCertsG13` (118.57s, 4.03 GB), `ElevenCertsG14` (25.73s, 3.69 GB), `ElevenCertsG15` (31.94s, 3.56 GB), `ElevenCertsG16` (54.50s, 3.74 GB), `ElevenCertsG17` (25.16s, 3.60 GB), `ElevenCertsG18` (51.97s, 4.11 GB), `ElevenCertsG19` (10.96s, 3.50 GB), `ElevenCertsG20` (8.36s, 3.44 GB), `ElevenCertsG21` (8.01s, 3.45 GB).
+  - Layer 4 (top-level theorems & axiom checks): `TwelveCore` (3.96s, 3.32 GB), `CheckTwelve` (3.03s, 3.28 GB).
+Zero `sorry`, zero `admit`, zero `native_decide`, zero custom axioms.
+The complete source manifest (`sources.tsv`, `modules`, `SHA256SUMS`, 1,143 modules) and standalone `replay.sh` include all dependencies.
+6 axiom checks:
+
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.ElevenSWAR.swar_bound                [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.ElevenGraph.Conditions.classify      [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.ElevenGraph.eleven_noleaf_impossible [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Twelve.twelve_cases                  [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Residual.twelve_iff                  [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Residual.seven_twelve_iff            [propext, Classical.choice, Quot.sound]
