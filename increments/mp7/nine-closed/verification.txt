@@ -1,0 +1,19 @@
+20261230 UTC+08. Author-side Lean 4.33.1, Mathlib v4.33.1 (release 819816b2e0a3bf405af45ae5c7af2491d8f5bee6).
+Clean extension verification on compiled dependencies (single-thread `lean -j1 -M7140 -s32768`):
+- `NineCourse0000`..`NineCourse0124`: verified byte-identical (`diff_0124=0`) to prior clean cold build (`20261230-185031-cold-NineCourse0000`).
+- `NineCourse0125`..`NineCourse0171`: cleanly built on `/nas` (zero errors, zero warnings).
+- `NineCourseAll`, `Q19258SWAR`, `Q19258Order`, `NineFinal`, `CheckCourse`: cleanly rebuilt in an empty staging directory (`/nas/CodexData/agy-math/topic-04/verify-nine-closed`) in 55s total (`NineCourseAll` 4.84s / 3.35 GB, `Q19258SWAR` 39.73s / 4.05 GB, `Q19258Order` 4.68s / 3.35 GB, `NineFinal` 2.72s / 3.35 GB, `CheckCourse` 2.52s / 3.32 GB).
+Zero `sorry`, zero `admit`, zero `native_decide`, zero custom axioms.
+The complete source manifest (`sources.tsv`, `modules`, `SHA256SUMS`, 1,092 modules) and standalone `replay.sh` include all dependencies.
+10 axiom checks:
+
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Masks.Q19258SWAR.H19258_mul_T19258_le   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Masks.Q19258SWAR.q19258_sorted_prod     [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.DenseFive.q19258_unsorted_prod            [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.DenseFive.q19258_impossible               [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.DenseFive.all_nine                        [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.DenseFive.omit_one_case                   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.DenseFive.omit_one_impossible             [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.DenseFive.final_cases                     [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Residual.course_iff                       [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Residual.seven_course_iff                 [propext, Classical.choice, Quot.sound]
