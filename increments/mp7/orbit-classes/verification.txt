@@ -1,0 +1,36 @@
+20261230 UTC+08. Author-side Lean 4.33.1, Mathlib v4.33.1.
+Clean extension build on compiled dependencies.
+Rebuilt OrbitStore, OrbitMove, OrbitAction, OrbitCourse, OrbitReturn, OrbitMap, NineExtra, NineLookup00, NineLookup01, NineLookup02, NineLookup03, NineLookup04, NineLookup05, NineLookup06, NineLookup07, NineLookup08, NineLookup09, NineLookup10, NineLookup11, NineLookup12, NineLookup13, NineLookup14, NineLookup15, NineLookup16, NineLookup17, NineIndex, NineMap, NineCharts00, NineCharts01, NineCharts02, NineCharts03, NineCharts04, NineCharts05, NineCharts06, NineCharts07, NineCharts08, NineCharts09, NineCharts10, NineCharts11, NineActs, CheckOrbitBase.
+The complete source manifest and standalone replay include the dependencies.
+30 axiom checks.
+
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Masks.same_tuple   [propext, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Masks.stored   [propext, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Masks.packGood   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Masks.combine   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.DenseFive.hword_at   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.DenseFive.local_sound   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.DenseFive.rows_move   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.DenseFive.chart_sound   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.DenseFive.hit_sound   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.DenseFive.checked   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.DenseFive.numbered   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.DenseFive.done_range   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.DenseFive.done_append   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.DenseFive.ready   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.DenseFive.remaining_pattern   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.DenseFive.original_bound   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.DenseFive.charts_ok   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.DenseFive.nineCharts00_ok   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.DenseFive.nineCharts01_ok   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.DenseFive.nineCharts02_ok   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.DenseFive.nineCharts03_ok   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.DenseFive.nineCharts04_ok   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.DenseFive.nineCharts05_ok   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.DenseFive.nineCharts06_ok   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.DenseFive.nineCharts07_ok   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.DenseFive.nineCharts08_ok   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.DenseFive.nineCharts09_ok   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.DenseFive.nineCharts10_ok   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.DenseFive.nineCharts11_ok   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.DenseFive.nineActions_ok   [propext, Classical.choice, Quot.sound]
