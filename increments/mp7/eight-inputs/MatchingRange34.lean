@@ -1,0 +1,12 @@
+import RouteAct
+
+namespace OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Profile
+
+def matchingTape34 : Tape := fun n => (if n < 5149 then (if n < 5126 then (if n < 5123 then 28648568453339686177313 else (if n < 5124 then 1281 else 234489946)) else (if n < 5131 then 1281 else (if n < 5134 then 77808810682557982707290 else 3178))) else (if n < 5160 then (if n < 5152 then 276433674 else (if n < 5157 then 3178 else 473622166707581375814153620549726377551941696971373784908137075511891567649032659874875990943813724899230030231537486362512502898743068445479558003574029765509781492910756143175820907051590805944683766697852814852638717078014588292315870799370954664679890403164470936485061635039760027553)) else (if n < 5166 then 39384548177095807141402 else (if n < 5169 then 39421698933337520408082 else 1282))))
+
+set_option maxRecDepth 10000 in
+set_option maxHeartbeats 16000000 in
+theorem matchingRange34 : Checked matching 5121 5184 :=
+  segment (t:=matchingTape34) (act:=matchingAction) (by decide)
+
+end OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Profile

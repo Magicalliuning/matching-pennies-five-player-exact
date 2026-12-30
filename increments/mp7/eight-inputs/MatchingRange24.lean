@@ -1,0 +1,12 @@
+import RouteAct
+
+namespace OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Profile
+
+def matchingTape24 : Tape := fun n => (if n < 3655 then (if n < 3651 then (if n < 3645 then 205851712 else (if n < 3646 then 614293589581969417924451897133918260796380490532052702135691014022197356487644043522028180715939970609160239629350585140734722132702721569094828825974206706197765191167125168872747154860505470563425733614740460259532908174475035519294775527540771776546598796236936417503757021989174251552 else 24645221637863440385944)) else (if n < 3652 then 35916183111337791653179 else (if n < 3654 then 86705448 else 47814735264444638561808))) else (if n < 3663 then (if n < 3660 then 1280 else (if n < 3661 then 140185083 else 1280)) else (if n < 3669 then (if n < 3664 then 28685097718442109372963 else 234358872) else (if n < 3670 then 1283 else 1283))))
+
+set_option maxRecDepth 10000 in
+set_option maxHeartbeats 16000000 in
+theorem matchingRange24 : Checked matching 3352 3672 :=
+  segment (t:=matchingTape24) (act:=matchingAction) (by decide)
+
+end OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Profile
