@@ -1,0 +1,9 @@
+import NineCore
+#print axioms OMA.S_matching_pennies_pairwise_shared_dice.Seven.NineCore.split_live
+#print axioms OMA.S_matching_pennies_pairwise_shared_dice.Seven.NineCore.isolated_pay
+#print axioms OMA.S_matching_pennies_pairwise_shared_dice.Seven.NineCore.branch
+#print axioms OMA.S_matching_pennies_pairwise_shared_dice.Seven.NineCore.nine
+#print axioms OMA.S_matching_pennies_pairwise_shared_dice.Seven.NineCore.equality
+#check OMA.S_matching_pennies_pairwise_shared_dice.Seven.NineCore.branch
+#check OMA.S_matching_pennies_pairwise_shared_dice.Seven.NineCore.nine
+#check OMA.S_matching_pennies_pairwise_shared_dice.Seven.NineCore.equality

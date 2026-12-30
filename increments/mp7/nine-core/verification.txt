@@ -1,0 +1,11 @@
+20261230 UTC+08. Author-side Lean 4.33.1, Mathlib v4.33.1.
+Fresh module in an isolated directory using compiled dependencies.
+Rebuilt NineCore.
+The complete source manifest and standalone replay include the dependencies.
+5 axiom checks.
+
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.NineCore.split_live   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.NineCore.isolated_pay   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.NineCore.branch   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.NineCore.nine   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.NineCore.equality   [propext, Classical.choice, Quot.sound]
