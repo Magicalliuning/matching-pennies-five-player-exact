@@ -1,0 +1,8 @@
+2026-12-30 UTC+08, Lean 4.33.1 and Mathlib v4.33.1.
+Author check with autoImplicit=false and relaxedAutoImplicit=false.
+52 linter warnings, no errors.
+OMA.R_matching_pennies_pairwise_shared_dice_R3_H2_R1.H1  [propext, Classical.choice, Quot.sound]
+OMA.R_matching_pennies_pairwise_shared_dice_R3_H2_R1.H2  [propext, Classical.choice, Quot.sound]
+OMA.R_matching_pennies_pairwise_shared_dice_R3_H2_R1.H3  [propext, Classical.choice, Quot.sound]
+OMA.R_matching_pennies_pairwise_shared_dice_R3_H2_R1.H4  [propext, Classical.choice, Quot.sound]
+OMA.R_matching_pennies_pairwise_shared_dice_R3_H2_R1.main  [propext, Classical.choice, Quot.sound]

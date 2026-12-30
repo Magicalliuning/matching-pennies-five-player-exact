@@ -1,0 +1,8 @@
+import OMAReductions.R_matching_pennies_pairwise_shared_dice_R3_H2_R1
+#check OMA.R_matching_pennies_pairwise_shared_dice_R3_H2_R1.main
+#print axioms OMA.R_matching_pennies_pairwise_shared_dice_R3_H2_R1.H1
+#print axioms OMA.R_matching_pennies_pairwise_shared_dice_R3_H2_R1.H2
+#print axioms OMA.R_matching_pennies_pairwise_shared_dice_R3_H2_R1.H3
+#print axioms OMA.R_matching_pennies_pairwise_shared_dice_R3_H2_R1.H4
+#print axioms OMA.R_matching_pennies_pairwise_shared_dice_R3_H2_R1.main
+example : OMA.R_matching_pennies_pairwise_shared_dice_R3_H2_R1.H1 → OMA.R_matching_pennies_pairwise_shared_dice_R3_H2_R1.H2 → OMA.R_matching_pennies_pairwise_shared_dice_R3_H2_R1.H3 → OMA.R_matching_pennies_pairwise_shared_dice_R3_H2_R1.H4 → OMA.R_matching_pennies_pairwise_shared_dice_R3.H2 := OMA.R_matching_pennies_pairwise_shared_dice_R3_H2_R1.main
