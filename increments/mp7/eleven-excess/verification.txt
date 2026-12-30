@@ -1,0 +1,21 @@
+20261230 UTC+08. Author-side Lean 4.33.1, Mathlib v4.33.1.
+Clean extension build on compiled dependencies.
+Rebuilt TeamEmbed, TeamRelabel, TeamChain, TeamNine, TeamExcess, CheckEleven.
+The complete source manifest and standalone replay include the dependencies.
+15 axiom checks.
+
+OMA.S_matching_pennies_pairwise_shared_dice.OddKernel.embed_to_n   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.OddKernel.labelling_exists   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.OddKernel.Labelling.edges   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.OddKernel.Labelling.backup   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.OddKernel.Labelling.reduce   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.OddKernel.Labelling.two   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.OddKernel.Labelling.chain   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.OddKernel.shorten   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.OddKernel.at_nine_neighbours   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.OddKernel.triangle_closed   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.OddKernel.degree_two_nine_impossible   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.OddKernel.eleven_excess   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.OddKernel.full_eleven   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.OddKernel.new_equality   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.OddKernel.nine_shapes   [propext, Classical.choice, Quot.sound]
