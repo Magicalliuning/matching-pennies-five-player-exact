@@ -1,0 +1,21 @@
+20261230 UTC+08. Author-side Lean 4.33.1, Mathlib v4.33.1.
+Clean extension build on compiled dependencies.
+Rebuilt OddMinimal, OddWeight, OddSelector, OddEquiv, CheckSelector.
+The complete source manifest and standalone replay include the dependencies.
+15 axiom checks.
+
+OMA.S_matching_pennies_pairwise_shared_dice.OddKernel.minimize   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.OddKernel.expansion   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.OddKernel.min_degree   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.OddKernel.no_even   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.OddKernel.connected   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.OddKernel.no_pair   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Information.edge_sum   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Information.all_budget   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Information.calibrate   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.OddKernel.reaches   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.OddKernel.max_pay   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.OddKernel.select   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.OddKernel.obstruction_iff   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.OddKernel.fixed_odd   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.OddKernel.all_odd   [propext, Classical.choice, Quot.sound]
