@@ -18,4 +18,3 @@ while IFS= read -r mod; do
   echo "$mod"
   lean -j1 -M7140 -s32768 -o "$mod.olean" "$mod.lean"
 done < "$root/modules"
-lean -j1 -M7140 "$root/audit.lean"

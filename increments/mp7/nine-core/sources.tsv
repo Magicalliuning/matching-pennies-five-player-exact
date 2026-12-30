@@ -418,3 +418,17 @@ SevenEdgeCertsG0	SUPPLEMENT
 SevenEdgeCertsG1	SUPPLEMENT
 SevenEdge5	SUPPLEMENT
 NineCore	.
+HalfBase	../seven/src
+HalfSep	../seven/src
+HalfLeg	../seven/src
+HalfGrid	../seven/src
+HalfTwo	../seven/src
+HalfJoint	../seven/src
+HalfExtra	../seven/src
+HalfMultiply	../seven/src
+HalfSplit	../seven/src
+HalfProduct	../seven/src
+HalfLift	../seven/src
+HalfBound	../seven/src
+NineWitness	.
+CheckNine	.
