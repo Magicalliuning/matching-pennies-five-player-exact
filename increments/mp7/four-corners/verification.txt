@@ -1,0 +1,24 @@
+20261230 UTC+08. Author-side Lean 4.33.1, Mathlib v4.33.1.
+Clean extension build on compiled dependencies.
+Rebuilt BoxMove, BoxCheck, BoxFour, BoxAll, CheckBoxes.
+The complete source manifest and standalone replay include the dependencies.
+18 axiom checks.
+
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Box.rescale_avg   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Box.original   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Box.force_avg   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Box.good_avg   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Box.boundary   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Box.eliminate   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Eight.frozen   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Eight.corner_ok   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Eight.drop_square   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Eight.by_square   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Eight.p0_box   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Eight.p4_box   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Eight.p295_box   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Eight.m0_box   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Eight.extended_size   [propext]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Eight.extras   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Eight.extended_safe   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Eight.extended_distinct   [propext, Quot.sound]
