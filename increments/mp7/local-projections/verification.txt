@@ -1,0 +1,31 @@
+20261230 UTC+08. Author-side Lean 4.33.1, Mathlib v4.33.1.
+Clean extension build on compiled dependencies.
+Rebuilt RowProfile, RowCodec, RowExtract, RowBook, RowSelect, RowReplace, RowLaw, RowCriterion, CheckRows.
+The complete source manifest and standalone replay include the dependencies.
+25 axiom checks.
+
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Profile.up_win   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Profile.deny_win   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Profile.separated   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Profile.variation   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Profile.essential_both   []
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Profile.agreement   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Profile.key_step   [propext, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Profile.sharp_valid   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Profile.colour_eq   [propext]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Profile.encode   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Profile.rowOK_all   [propext]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Profile.sizes   []
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Profile.lookup   [propext, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Profile.select   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Profile.change_link   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Profile.tight_at   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Profile.row_choice   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Profile.ordered_all   [propext]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Profile.grows   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Profile.oriented_rows   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Profile.recover   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Profile.extract   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Profile.transfer   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Profile.criterion   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Profile.both   [propext, Classical.choice, Quot.sound]
