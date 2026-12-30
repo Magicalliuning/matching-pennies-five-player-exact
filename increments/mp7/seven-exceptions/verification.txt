@@ -1,0 +1,24 @@
+20261230 UTC+08. Author-side Lean 4.33.1, Mathlib v4.33.1.
+Clean extension build on compiled dependencies.
+Rebuilt MaskSparse, MaskValue, SevenExceptions, OrbitPay, LastNine, CheckLast.
+The complete source manifest and standalone replay include the dependencies.
+18 axiom checks.
+
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Masks.extend   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Masks.sparse_leaf   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Masks.earns_step   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Masks.earns_order   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Masks.sparse_sound   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Masks.weak   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Masks.q213_weak   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Masks.q214_weak   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Masks.q230_weak   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Masks.q231_weak   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Masks.q2065_weak   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Masks.q6756_weak   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Masks.q24142_weak   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Masks.remaining_one   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.DenseFive.pay   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.DenseFive.escape_bound   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.DenseFive.last_of_eight   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.DenseFive.last_if_ready   [propext, Classical.choice, Quot.sound]
