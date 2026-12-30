@@ -1,0 +1,16 @@
+20261230 UTC+08. Author-side Lean 4.33.1, Mathlib v4.33.1 (release 819816b2e0a3bf405af45ae5c7af2491d8f5bee6).
+Clean empty-directory extension rebuild on compiled dependencies (`/nas/CodexData/agy-math/topic-04/verify-eleven-core`, single-thread `lean -j1 -M7140 -s32768`):
+- Rebuilt all 11 modules from scratch in 44s total, zero errors, zero warnings, peak RSS 3.51 GB:
+  `TenTips` (3.09s), `TenCapacity` (2.72s), `TenHubs` (2.77s), `FreeMask` (2.74s), `FreeTable` (2.78s), `FreeOptions` (2.97s), `TenShape` (5.94s), `TenSevenMask` (7.19s), `TenNoLeaf` (5.58s), `ElevenCore` (5.41s), `CheckEleven` (2.86s).
+Zero `sorry`, zero `admit`, zero `native_decide`, zero custom axioms.
+The complete source manifest (`sources.tsv`, `modules`, `SHA256SUMS`, 1,102 modules) and standalone `replay.sh` include all dependencies.
+8 axiom checks:
+
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.TenGraph.Conditions.unique_frame   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.TenGraph.all_ten_cases_ok          [propext]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.TenGraph.ten_mask_impossible       [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.TenGraph.ten_noleaf_impossible     [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Eleven.eleven_live                 [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Eleven.eleven_cases                [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Residual.eleven_iff                [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Residual.seven_eleven_iff          [propext, Classical.choice, Quot.sound]
