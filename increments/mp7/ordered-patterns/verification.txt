@@ -1,0 +1,21 @@
+20261230 UTC+08. Author-side Lean 4.33.1, Mathlib v4.33.1.
+Clean extension build on compiled dependencies.
+Rebuilt ProductAssoc, OrderedPatterns, OrderedBlock, OrderedPair, OrderedTree, OrderedSeven, CheckOrdered.
+The complete source manifest and standalone replay include the dependencies.
+15 axiom checks.
+
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Ordered.harris   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Ordered.cover   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Ordered.improve   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Ordered.comparable   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Ordered.choose_mono   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Ordered.block   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Ordered.pair_forms   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Ordered.pair   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Ordered.same_mono   [propext]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Ordered.pin_mono   [propext]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Ordered.run   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Bundles.Ordered.realize   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Sync.seven_blocked   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Sync.reduced_column   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Sync.five_blocked   [propext, Classical.choice, Quot.sound]
