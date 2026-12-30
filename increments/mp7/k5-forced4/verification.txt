@@ -1,0 +1,26 @@
+20261231 UTC+08. Author-side Lean 4.33.1, Mathlib v4.33.1 (release 819816b2e0a3bf405af45ae5c7af2491d8f5bee6).
+Clean empty-directory extension rebuild on compiled upstream dependencies (`/nas/CodexData/agy-math/topic-04/verify-k5-forced4`, zero `.olean` files present before build, every module compiled with single-thread `lean -j1 -M7140 -s32768 -DwarningAsError=true`):
+- Comment-stripped forbidden-token audit across all 69 `.lean` source files: CLEAN (0 matches for `sorry`, `admit`, `axiom`, `native_decide`, `implemented_by`, `extern`, `unsafe`).
+- Rebuilt all 69 modules from scratch in 917s wall time (15m17s across 3 balanced single-thread queues), zero errors, zero warnings, peak single-process RSS 7.10 GB (`TenCourse00`, 7,099,832 KB; max across all 50 `TenSWAR*` modules was 4.26 GB, `TenSWAR8947P1`, 4,260,840 KB):
+  - Stage 1 (foundation & hybrid SWAR engines, 7 modules): `TenSparse9` (6.77s, 3.39 GB), `TenSWARBase` (6.78s, 3.28 GB), `TenSWARCore` (28.68s, 3.68 GB), `TenSWARML` (13.53s, 3.62 GB), `TenSWAR` (16.82s, 3.68 GB), `TenExtra` (4.02s, 3.18 GB), `TenActs` (3.46s, 3.23 GB).
+  - Stage 2 (19-class combinatorial orbit-routing cover, 10 modules): `TenGroup00` (28.21s, 5.02 GB), `TenGroup01` (27.55s, 4.83 GB), `TenGroup02` (23.91s, 4.71 GB), `TenGroup03` (39.03s, 5.23 GB), `TenGroup04` (27.97s, 5.01 GB), `TenGroup05` (27.92s, 5.16 GB), `TenIndex` (2.72s, 3.29 GB), `TenCourse00` (141.34s, 7.10 GB), `TenCourse01` (58.11s, 5.24 GB), `TenCourseAll` (2.89s, 3.31 GB).
+  - Stage 3 (7 analytic 10D hybrid SWAR exceptions, 50 modules covering 7,565 10D leaves, 46 `Ord9Step` proofs, 22 `K₃+K₂` boundary faces):
+    - `TenSWAR9710` (`282` 10D leaves, `1` face, `S₄` + `24` `Ord9Step`s): `Common` (3.73s, 3.31 GB), `P0` (36.03s, 4.12 GB), `P1` (30.46s, 4.06 GB), master (18.72s, 4.04 GB).
+    - `TenSWAR9668` (`305` 10D leaves, `1` face, `S₃` + `15` `Ord9Step`s): `Common` (3.90s, 3.31 GB), `P0` (38.74s, 4.07 GB), `P1` (32.69s, 4.07 GB), master (15.03s, 3.86 GB).
+    - `TenSWAR9662` (`524` 10D leaves, `1` face, `D₅`): `Common` (3.59s, 3.31 GB), `P0`–`P2` (40.33–41.79s, ≤ 4.16 GB), master (9.21s, 3.80 GB).
+    - `TenSWAR8947` (`920` 10D leaves, `2` faces, `Z₂`): `Common` (8.91s, 3.26 GB), `P0`–`P3` (66.55–72.85s, ≤ 4.26 GB), master (7.56s, 3.57 GB).
+    - `TenSWAR9673` (`1,544` 10D leaves, `6` faces, `Z₂²` + `4` `Ord9Step`s): `Common` (4.76s, 3.37 GB), `P0`–`P6` (36.51–43.33s, ≤ 4.09 GB), master (14.06s, 3.83 GB).
+    - `TenSWAR9666` (`1,611` 10D leaves, `3` faces, `S₄`): `Common` (4.69s, 3.36 GB), `P0`–`P7` (41.66–49.33s, ≤ 4.10 GB), master (14.41s, 4.07 GB).
+    - `TenSWAR9667` (`2,379` 10D leaves, `8` faces, `Z₂` + `3` `Ord9Step`s): `Common` (5.48s, 3.39 GB), `P0`–`P9` (38.33–52.60s, ≤ 4.10 GB), master (12.76s, 3.70 GB).
+  - Stage 4 (top-level theorems & axiom checks, 2 modules): `K5Forced4` (3.01s, 3.35 GB), `CheckK5Forced4` (2.73s, 3.31 GB).
+Zero `sorry`, zero `admit`, zero `native_decide`, zero custom axioms.
+The complete source manifest (`sources.tsv`, `modules`, `SHA256SUMS`, 1,211 modules) and standalone `replay.sh` include all dependencies.
+7 axiom checks:
+
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.TenSWAR.swar_bound           [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.TenSWAR.swar_impossible      [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.DenseFive.all_ten19          [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.K5Forced4.ten_forced4_refine [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.K5Forced4.k5_forced4_cases   [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Residual.k5_forced4_iff      [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Residual.seven_k5_forced4_iff [propext, Classical.choice, Quot.sound]
