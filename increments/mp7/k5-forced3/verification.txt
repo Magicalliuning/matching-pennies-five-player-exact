@@ -1,0 +1,23 @@
+20261231 UTC+08. Author-side Lean 4.33.1, Mathlib v4.33.1 (release 819816b2e0a3bf405af45ae5c7af2491d8f5bee6).
+Clean empty-directory extension rebuild on compiled upstream dependencies (`/nas/CodexData/agy-math/topic-04/verify-k5-forced3`, zero `.olean` files present before build, `LEAN_PATH` strictly excluding development outputs, every module compiled with single-thread `lean -j1 -M7140 -s32768 -DwarningAsError=true`):
+- Comment-stripped forbidden-token audit across all 211 `.lean` source files: CLEAN (0 matches for `sorry`, `admit`, `axiom`, `native_decide`, `implemented_by`, `extern`, `unsafe`).
+- Rebuilt all 211 modules from scratch in 4,285s wall time (71m25s under memory-guarded adaptive concurrency), zero errors, zero warnings, peak single-process RSS 5.42 GiB (`TenF3Course17`, 5,679,812 KB; max across all 148 `TenF3SWAR*` modules was 4.22 GiB, `TenF3SWAR3855P0`, 4,421,676 KB):
+  - Stage 1 (subset-face SWAR extension & 21 combinatorial star proofs, 3 modules): `TenSWARSub` (8.95s, 3.28 GiB), `TenF3Extra` (3.24s, 3.02 GiB), `TenF3Comb` (10.83s, 3.25 GiB).
+  - Stage 2 (5-class `f = 3` combinatorial orbit-routing cover across `16,225` tables / `8,152` covered orbits + `49` stars, 58 modules): `TenF3Group00`–`TenF3Group33` (20.41–34.64s, peak `TenF3Group33` 5.04 GiB), `TenF3Index` (4.53s, 3.04 GiB), `TenF3Course00`–`TenF3Course21` (33.20–59.94s, peak `TenF3Course17` 5.42 GiB), `TenF3CourseAll` (3.91s, 3.02 GiB).
+  - Stage 3 (28 analytic 10D hybrid SWAR exceptions, 148 modules covering `30,535` 10D leaves, `177` depth-2 `Ord9Step` proofs, `147` subset `K₃+K₂` boundary faces across `4` single-file stars + `24` `Common` + `96` `P*` chunks + `24` master glue modules):
+    - Single-file stars (`4`): `TenF3SWAR4895` (20.72s, 4.17 GiB), `TenF3SWAR4509` (36.98s, 4.09 GiB), `TenF3SWAR4899` (70.74s, 4.05 GiB), `TenF3SWAR9472` (113.27s, 3.66 GiB).
+    - Multi-chunk stars (`24`): `TenF3SWAR0` (`2` chunks), `TenF3SWAR55` (`14` chunks), `TenF3SWAR57` (`8` chunks), `TenF3SWAR64` (`3` chunks), `TenF3SWAR250` (`3` chunks), `TenF3SWAR515` (`4` chunks), `TenF3SWAR3760` (`4` chunks), `TenF3SWAR3840` (`8` chunks), `TenF3SWAR3855` (`4` chunks), `TenF3SWAR3857` (`2` chunks), `TenF3SWAR3887` (`3` chunks), `TenF3SWAR3888` (`3` chunks), `TenF3SWAR3890` (`2` chunks), `TenF3SWAR3953` (`2` chunks), `TenF3SWAR4825` (`6` chunks), `TenF3SWAR5125` (`2` chunks), `TenF3SWAR5185` (`3` chunks), `TenF3SWAR7645` (`3` chunks), `TenF3SWAR7656` (`5` chunks), `TenF3SWAR9113` (`3` chunks), `TenF3SWAR9171` (`4` chunks), `TenF3SWAR9176` (`3` chunks), `TenF3SWAR9463` (`2` chunks), `TenF3SWAR9471` (`3` chunks); `Common` 3.45–11.60s (≤ 3.28 GiB), `P*` chunks 50.15–109.64s (≤ 4.22 GiB), master glue 5.42–16.95s (≤ 3.70 GiB).
+  - Stage 4 (top-level theorems & axiom checks, 2 modules): `K5Forced3` (5.72s, 3.24 GiB), `CheckK5Forced3` (3.20s, 3.20 GiB).
+Zero `sorry`, zero `admit`, zero `native_decide`, zero custom axioms.
+The complete source manifest (`sources.tsv`, `modules`, `SHA256SUMS`, 1,421 modules) and standalone `replay.sh` include all dependencies.
+9 axiom checks:
+
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.TenSWARSub.checkFaceSub_sound        [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.TenSWARSub.swar_sub_bound            [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.TenSWARSub.swar_sub_impossible       [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.TenSWARSub.sparse9_direct_impossible [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.DenseFive.all_tenF3                  [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.K5Forced3.ten_forced3_refine         [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.K5Forced3.k5_forced3_cases           [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Residual.k5_forced3_iff              [propext, Classical.choice, Quot.sound]
+OMA.S_matching_pennies_pairwise_shared_dice.Seven.Residual.seven_k5_forced3_iff        [propext, Classical.choice, Quot.sound]
